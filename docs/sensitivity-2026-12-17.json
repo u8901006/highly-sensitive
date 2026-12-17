@@ -4,6 +4,36 @@
   "papers": [
     {
       "pmid": "[object Object]",
+      "title": "Hepatic stellate cell-derived extracellular matrix protein 1 protects against metabolic dysfunction-associated steatotic liver disease: the metabolic regulatory role of hepatic stellate cells.",
+      "journal": "Biochemical and biophysical research communications",
+      "date": "2026 Dec 16",
+      "abstract": "Extracellular matrix protein 1 (ECM1) is highly expressed in quiescent hepatic stellate cells (HSCs) and maintains liver homeostasis; however, its role in hepatocyte lipid metabolism remains unclear. Here, we investigated the role of HSC-derived ECM1 in hepatocyte lipid metabolism in metabolic dysfunction-associated steatotic liver disease. ECM1 expression was examined in public transcriptomic datasets and lipid-overloaded NIH/3T3 fibroblasts. HSC-specific Ecm1 knock-in mice fed a high-fat diet (HFD) for 12 weeks and ECM1-treated hepatocytes were used to assess its in vivo and paracrine functions, respectively. Hepatic ECM1 expression was reduced in patients with fatty liver (GSE126848) and in NIH/3T3 cells exposed to oleic/palmitic acid at both the mRNA and protein levels. Conditioned medium from ECM1-overexpressing LX-2&#x202f;cells reduced the expression of lipogenic genes (SREBF1, ACACB, SCD1) in the human hepatocyte cell line THLE-2, while recombinant mouse ECM1 attenuated lipid accumulation and lipogenic gene expression in mouse hepatocytes. HSC-specific Ecm1 overexpression in HFD-fed mice reduced serum ALT and AST levels, ameliorated dyslipidemia, improved glucose tolerance, and alleviated hepatic steatosis and lipid deposition, with reduced hepatic triglyceride content and lipogenic gene expression. Inflammation was also attenuated, as shown by reduced hepatic CD68-positive areas, serum MCP-1, and pro-inflammatory gene expression. Immunoprecipitation-mass spectrometry (IP-MS) and reciprocal co-IP identified aminopeptidase N (ANPEP) as an ECM1-interacting protein; ANPEP overexpression promoted, whereas its silencing suppressed, lipogenic gene expression in hepatocytes. These findings identify HSC-derived ECM1 as a regulator of hepatic lipid homeostasis and suggest a potential role for ANPEP in ECM1-mediated regulation of hepatocyte lipid metabolism.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "ANPEP",
+        "ECM1",
+        "Hepatic stellate cells",
+        "Lipid metabolism",
+        "MASLD"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Differential Susceptibility to Intrauterine Adhesion Following Standardized Uterine Injury Across Estrous Stages in Mice.",
+      "journal": "Reproductive medicine and biology",
+      "date": "2026",
+      "abstract": "PURPOSE: To investigate why the same standardized uterine injury leads to different severities of intrauterine adhesion (IUA) and to identify early biological features associated with high susceptibility. METHODS: Regularly cycling female C57BL/6J mice received the same bilateral uterine injury during proestrus (IUA-P), estrus (IUA-E), metestrus (IUA-M) or diestrus (IUA-D). Histopathology, reproductive outcomes, Day 7 RNA sequencing, qRT-PCR, Western blotting, and immunofluorescence were evaluated. RESULTS: Standardized uterine injury resulted in markedly different IUA severities across estrous stages. IUA-E mice exhibited greater epithelial disruption, gland loss, collagen deposition, and fibrosis-associated protein expression, alongside lower pregnancy rates, fewer implantation sites, and smaller litters. Day 7 transcriptomics identified enhanced immune-related expression patterns involving leukocyte migration, chemotaxis, myeloid inflammation, and C-type lectin receptor signaling in IUA-E. qRT-PCR supported selected inflammatory gene expression patterns, while Clec4e/MINCLE was elevated at transcript and protein levels. Immunofluorescence revealed higher MINCLE coexpression among F4/80-positive cells in IUA-E. CONCLUSIONS: Estrous stage at injury influences subsequent IUA susceptibility despite standardized injury conditions. The high-susceptibility IUA-E phenotype was associated with an enhanced early myeloid inflammatory response, with/MINCLE representing a candidate macrophage-associated component for further functional investigation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "endometrial fibrosis",
+        "estrous cycle",
+        "inflammation",
+        "intrauterine adhesions",
+        "uterine injury"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
       "title": "Preliminary Evaluation of the Anticancer Potential of Terminalia catappa (TC) Seed Lectin: Structural Modeling and Nanoparticle Formulation.",
       "journal": "The protein journal",
       "date": "2026 Dec 15",
@@ -96,15 +126,6 @@
     },
     {
       "pmid": "[object Object]",
-      "title": "Gene therapy of hematopoietic stem cells: from molecular tools to transformative therapies.",
-      "journal": "Blood",
-      "date": "2026 Dec 9",
-      "abstract": "Hematopoietic gene therapy has progressed from an experimental strategy for rare monogenic disorders to a clinically validated therapeutic modality with applications across benign and malignant diseases. Previous clinical studies established the feasibility of autologous gene-modified transplantation, while also exposing critical risks associated with insertional mutagenesis and genotoxic conditioning. The development of self-inactivating (SIN) retrovirus vectors, improved manufacturing processes, and modified conditioning regimens subsequently enabled effective gene addition therapies for hemoglobinopathies, immunodeficiencies, and metabolic disorders1. Programmable genome editing has further expanded the field from introducing functional transgenes to directly modifying endogenous loci. This review summarizes the technologies underlying contemporary hematopoietic gene therapy with the focus on the future use of HSCs as the primary target from viral gene addition to next-generation genome and epigenome editing, and examines evolving approaches to delivery, conditioning, and in vivo selection. We highlight emerging applications and discuss challenges that will shape the field's next phase.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
-      "keywords": []
-    },
-    {
-      "pmid": "[object Object]",
       "title": "Diet-induced MASH liver fibrosis promoted by EphB2 can be targeted by a small-molecule tetramerization inhibitor.",
       "journal": "Proceedings of the National Academy of Sciences of the United States of America",
       "date": "2026 Dec 15",
@@ -120,17 +141,25 @@
     },
     {
       "pmid": "[object Object]",
-      "title": "Coinfection order dictates viral interference between RSV and rhinovirus in infant respiratory epithelium, with differential sensitivity to type III interferon.",
-      "journal": "Journal of virology",
-      "date": "2026 Dec 9",
-      "abstract": "Coinfection with respiratory syncytial virus (RSV) and rhinovirus (RV) is the most frequently detected coinfection in infants, yet mechanisms governing viral interference and disease outcome remain poorly understood. Although infection order is a key determinant of coinfection outcome involving RSV, influenza, rhinovirus, and SARS-CoV-2, its role in RSV/RV coinfections has not been defined. Using infant-derived human nasal organoids at the air-liquid interface, we demonstrate that coinfection order fundamentally determines the outcome of RSV/RV interactions. An initial RSV infection almost completely inhibits secondary RV coinfection, whereas primary RV infection only partially impairs a subsequent RSV coinfection. These distinct outcomes are accompanied by divergent temporal antiviral and pro-inflammatory responses. We show that type III interferons restrict RV but not RSV replication, identifying type III interferons as one of the candidate mediators of RSV-induced suppression of RV. In contrast, partial impairment of RSV following RV infection occurs through an interferon-independent mechanism. Despite marked differences, RSV/RV coinfections do not exacerbate epithelial injury or innate immune responses beyond that induced by RSV alone, indicating RSV is the dominant driver of pathology in coinfections. Collectively, our data establishes coinfection order as a critical determinant of RSV/RV outcome and reveals novel and mechanistic insight into viral-host interactions in the infant nasal epithelium.IMPORTANCEThis study uncovers fundamental differences in infant epithelial control of two major pediatric viral pathogens. We demonstrate for the first time that the order of coinfection fundamentally determines the outcome of RSV-RV interactions within infant respiratory epithelium. By identifying differential susceptibility to type III interferon, our study suggests that this difference among respiratory viruses can influence coinfection outcomes. Importantly, despit",
+      "title": "ESIPT fluorescence and chiroptical response in a hierarchical twist grain boundary frustrated phase of centrosymmetric chiral trimers.",
+      "journal": "RSC advances",
+      "date": "2026 Dec 16",
+      "abstract": "Currently, efforts are underway to strategically incorporate excited-state intramolecular proton transfer (ESIPT) fluorescence into liquid crystals (LCs) to achieve synergistic outcomes and enable multifunctional dyes for diverse advanced end uses. This research remains in its infancy, with few studies on ESIPT-active columnar (Col)/chiral nematic (N*)/smectic (Sm) phases. Thus, systematic approaches to realize other LC phases characterized by broad, tunable dual fluorescence, large Stokes shifts, and environmental sensitivity are absolutely essential. However, this task is difficult, especially for frustrated LC phases, given their structural complexity and narrow thermal range of existence. In this direction, we report the first ESIPT-active frustrated LC: the twist grain boundary (TGB) phase with chiral smectic C (SmC*) blocks, abbreviated as TGBC*, realized through the rational design and synthesis of novel centrosymmetric, A-B-A-type linear chiral trimers. They form by covalently tethering both ends of an ESIPT-active bis-salicylaldimine (B) core to natural cholesterol (A)two identical flexible spacers of varying length and parity. Microscopic and calorimetric studies, coupled with powder X-ray diffraction, reveal the TGBC* phase over a wide thermal range; some also exhibit the blue phases I/II and III (BP-I/II, III) and the chiral nematic (N*) phase. The dual emission arising from photoinduced enol-keto tautomerism of trimers, with large Stokes shifts, is observed in two condensed states (solid and TGBC* phase) and in solution; the entire thermal range of the TGBC* phase exhibits ESIPT fluorescence. The chiroptical response of the TGBC* phase has been authenticated using circular dichroism (CD) spectroscopy. The observation of a persistent CD activity with Cotton-effect responses and enhanced ESIPT emission intensity at lower temperatures underscores the significance of this investigation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": []
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "DCAF7 safeguards hematopoietic stem cell function by restricting RAC2 hyperactivation.",
+      "journal": "Clinical science (London, England : 1979)",
+      "date": "2027 Jan 13",
+      "abstract": "Hematopoietic stem cells (HSCs) sustain lifelong blood production through tightly regulated self-renewal, quiescence, and differentiation. Disruption of these processes contributes to hematopoietic failure, clonal expansion, and malignant transformation, underscoring the importance of defining molecular pathways that maintain HSC function. Here, we identify DCAF7 as a critical regulator of HSC homeostasis. DCAF7 was relatively enriched in hematopoietic stem and progenitor cell populations, and hematopoietic conditional deletion of Dcaf7 in mice resulted in peripheral cytopenias, myeloid bias, and expansion of phenotypically defined HSCs. Despite their numerical increase, Dcaf7-/- HSCs displayed loss of quiescence, increased apoptosis, and impaired long-term repopulating capacity. Dcaf7 deficiency was also associated with multiple HSC aging-associated features. At the molecular level, DCAF7 interacted with RAC2, and Dcaf7 deletion increased RAC2-GTP levels without altering total RAC2 abundance. DCAF7 also promoted predominantly K63-linked RAC2 polyubiquitination. Partial Rac2 knockdown improved the long-term hematopoietic repopulating capacity of Dcaf7-deficient cells. Collectively, our findings identify DCAF7 as an important regulator of HSC homeostasis and support excessive RAC2 activity as a contributor to the hematopoietic dysfunction caused by DCAF7 loss.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
       "keywords": [
-        "RSV",
-        "coinfection",
-        "innate immune response",
-        "interferon",
-        "rhinovirus"
+        "DCAF7",
+        "Hematopoietic homeostasis",
+        "Hematopoietic stem cells",
+        "RAC2 signaling"
       ]
     },
     {
@@ -363,6 +392,20 @@
         "Sorcin",
         "TIAR",
         "p53"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Serum peptides penetrate dense poly(ethylene glycol) coatings on nanoparticles and modulate serum protein adsorption.",
+      "journal": "Acta biomaterialia",
+      "date": "2027 Jan",
+      "abstract": "PEGylation is a commonly used strategy to extend the systemic circulation of nanomedicines and nanocarriers by reducing serum protein adsorption and thereby limiting rapid elimination. However, even densely PEGylated nanoparticles (NPs) can undergo substantial interactions with serum components, which may compromise their circulation and therapeutic performance. This study investigates the role of circulating human serum peptides (HSPs) in modulating protein association on densely PEGylated NPs. In vitro experiments with PEGylated gold nanoparticles (AuNPs) demonstrated that pre-association of HSPs can alter subsequent serum protein association, with the magnitude and direction of the effect depending on the PEG architecture. Molecular dynamics (MD) simulations revealed that, while the \"brush\" PEG chain obstructs direct association of human serum albumin with the AuNP surface, HSPs can access the dense PEG layers and interact directly with the AuNP surface. Under the simulated conditions, HSPs further accumulated and formed peptide clusters within the PEG layer, which provided a potential molecular basis for subsequent albumin association. Experimental studies with different PEG chain lengths and grafting densities further demonstrated that peptide-mediated modulation of protein association is dependent on the nanoparticle interfacial configuration. Moreover, peptide pre-association produced a time-dependent alteration in the circulating abundance of PEGylated AuNPs in vivo. Together, these findings suggest that serum peptides represent an underappreciated component of the nanoparticle interface that can remodel the local PEG-protein interaction environment and modulate protein association and nanoparticle fate in a context-dependent manner. STATEMENT OF SIGNIFICANCE: PEGylation is a cornerstone strategy for imparting stealth properties to nanomedicines, yet its frequent failure in vivo remains poorly explained. Here, we show that serum peptides can access nanoparti",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Human serum peptides",
+        "Peptide stack",
+        "Poly(ethylene glycol) coating",
+        "Protein corona"
       ]
     },
     {
@@ -725,46 +768,6 @@
         "ferroptosis",
         "liver fibrosis",
         "metabolic remodeling"
-      ]
-    },
-    {
-      "pmid": "[object Object]",
-      "title": "Transcriptomics reveals the gene expression dynamics during embryonic development of largemouth bass (Micropterus nigricans) at the endogenous nutrition stage.",
-      "journal": "Comparative biochemistry and physiology. Part D, Genomics & proteomics",
-      "date": "2027 Mar",
-      "abstract": "The early developmental stages of fish exhibit the highest mortality and greatest environmental sensitivity throughout their life cycle. This period encompasses a series of crucial biological events, including morphogenesis, organ differentiation, and nutritional mode transition from fertilized eggs to newly hatched larvae. Although largemouth bass (Micropterus nigricans) is a commercially important fish species in China, the molecular regulatory mechanisms governing its endogenous nutritional stage remain largely unexplored. To elucidate the molecular basis of this critical period, we performed transcriptomic profiling across six consecutive developmental stages (Multicellular, Blastula, Gastrula, Neurula, Organogenesis, and 5&#xa0;day post hatching larvae). Our results reveal stage-specific transcriptional programs: the multicellular-to-blastula transition is characterized by stage-specific enrichment of by cell cycle and DNA replication pathways, with MCM complex (mcm2-5) upregulation accelerating proliferation; the blastula-to-gastrula transition features activation of bmp4, fgfr2, and lft1 for germ layer induction; the neurula stage exhibits transcriptional bursts and enrichment of neural tube-related pathways; organogenesis involves simultaneous activation of focal adhesion (col1a1b, col4a5, tnc) and Wnt signaling (wnt1, wnt4, wnt3a) pathway; and 5 dph larvae show visual function maturation, with light transduction genes (gnat1, gnat2, gucy2f, pde6b) identified as hub genes. Mfuzz analysis further reveals sustained upregulation of Cluster 14 (igf2r&#x3001;napin&#x3001;vamp7&#x3001;il1b&#x3001;aco2) indicating functional maturation, while Cluster 29 (mcm10, espl1, cep152, cep44, cep295) confirms declining cell division activity. Collectively, this study provides a transcriptomic resource for understanding largemouth bass embryonic development and offers molecular insights for improving hatchery practices.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
-      "keywords": [
-        "Embryonic development",
-        "Micropterus nigricans",
-        "Temporal dynamic features",
-        "Transcriptome"
-      ]
-    },
-    {
-      "pmid": "[object Object]",
-      "title": "Ferroptotic stress promotes hematopoietic stem cell aging through S1P-dependent epigenetic and lipid remodeling.",
-      "journal": "Blood",
-      "date": "2026 Dec 10",
-      "abstract": "Aging of hematopoietic stem cells (HSCs) impairs hematopoietic regeneration and differentiation, contributing to immune aging, systemic inflammation, and reduced lifespan. Strategies to rejuvenate aged HSCs and restore immune homeostasis remain limited. Here, we identify ferroptotic stress as a key contributor to HSC aging. Mechanistically, increased sphingosine metabolism elevates sphingosine-1-phosphate (S1P), which suppresses histone deacetylase (HDAC) activity and enhances H3K9 acetylation, thereby upregulating lysophosphatidylcholine acyltransferase 2 (Lpcat2) and promoting the accumulation of proferroptotic phospholipids in aged HSCs. Genetic or pharmacological inhibition of sphingosine kinase 2 (Sphk2) reduces S1P levels, suppresses Lpcat2 expression, and attenuates ferroptotic stress in aged mouse and human HSCs. Notably, Sphk2 inhibition improves HSC function, restores immune homeostasis, and modestly extends lifespan in aged mice. Together, these findings identify an S1P-HDAC-Lpcat2 pathway linking epigenetic and lipid remodeling to ferroptotic stress and highlight sphingosine metabolism as a therapeutic target for HSC aging.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
-      "keywords": []
-    },
-    {
-      "pmid": "[object Object]",
-      "title": "Associations of sensory processing sensitivity with cannabis motives and consumption in young adults.",
-      "journal": "Addictive behaviors",
-      "date": "2027 Jan",
-      "abstract": "Sensory processing sensitivity (SPS) is a personality trait characterized by heightened responsiveness to both internal and environmental stimuli. Because substances can be used to reduce overstimulation, it has been hypothesized that SPS may correlate to cannabis use. Limited research has examined these associations, finding no relationship with cannabis abuse. Beyond levels of use, SPS could be associated with motives for using cannabis, but this has yet to be examined. The present study examined concurrent associations of SPS with cannabis use frequency, cannabis abuse symptoms, and cannabis use motives in young adults. Participants were 195 23-year-olds from Qu&#xe9;bec, Canada who self-reported SPS and cannabis measures. Path analyses indicated that SPS was not related to cannabis use frequency or abuse symptoms. Further, SPS was related to social, coping, and expansion motives for cannabis use. When examining SPS subscales, low sensory threshold/ease of excitation was associated with social and conformity motives for cannabis use, while aesthetic sensitivity was associated with enhancement and expansion motives. These results suggest that SPS is related to diverse cannabis motives, rather than only to coping as hypothesized in previous literature. Motivations for cannabis use could inform intervention strategies that are implemented when individuals high in SPS seek treatment for cannabis use problems.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
-      "keywords": [
-        "Abuse",
-        "Cannabis",
-        "Highly sensitive personality",
-        "Marijuana",
-        "Motivation",
-        "Sensitivity",
-        "Substance use"
       ]
     }
   ]
