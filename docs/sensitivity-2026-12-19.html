@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Highly Sensitive &middot; 高敏感研究文獻日報 &middot; 2026年12月19日</title>
+<meta name="description" content="2026年12月19日 高敏感研究文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; --card-bg: color-mix(in srgb, var(--surface) 92%, white); }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .news-card.featured:hover { border-color: var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(255,253,249,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff7f0; background: var(--accent); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 100px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .clinic-banner { margin-top: 48px; animation: fadeUp 0.5s ease 0.4s both; }
+  .clinic-links { display: flex; flex-direction: column; gap: 10px; }
+  .clinic-link { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); }
+  .clinic-link:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .clinic-icon { font-size: 28px; flex-shrink: 0; }
+  .clinic-name { font-size: 15px; font-weight: 700; color: var(--text); flex: 1; }
+  .clinic-desc { font-size: 12px; color: var(--muted); margin-top: 2px; font-weight: 400; }
+  .clinic-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 70px; font-size: 11px; } .clinic-links { gap: 8px; } .clinic-link { padding: 14px 18px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🌸</div>
+    <div class="header-text">
+      <h1>Highly Sensitive &middot; 高敏感研究文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月19日</span>
+        <span class="badge badge-count">📊 52 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA Nemotron</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">本日文獻集中探討高敏感特質（SPS）與自閉症、環境敏感度與青少年精神健康、生物醫學研究中的敏感性機制（如轉譯控制、酶調節）之間的關聯，特別是涉及感官處理、情緒調節及生理機制。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#1</span>
+            <span class="emoji-icon">🔍</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>Sensory processing sensitivity and autism spectrum disorder in adult women without intellectual disability: An exploratory pilot study.</h3>
+          <p class="journal-source">Acta psychologica &middot; Sensory processing sensitivity and autism spectrum disorder in adult women without intellectual disability: An exploratory pilot study.</p>
+          <p>SPS在自閉症成年女性中顯著高於對照組，三個SPS維度（EOE、LST、AES）與自閉症特徵、感官模式顯著相關，但HSPS未能作為自閉症的可靠診斷工具。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">50例自閉症成年女性與57例健康對照，年齡18-55歲，無智力障礙</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">使用HSPS、AASP、GQ-ASC、AQ評估SPS、自閉症特徵與感官處理模式</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">自閉症群組 vs. 對照組</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">ASD組HSPS總分顯著較高（Cohen's d=1.03），三個亞量尺度皆顯著差異；但ROC分析顯示HSPS無顯著區分自閉症診斷的能力（AUC<0.70）</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">高敏感特質</span><span class="tag">環境敏感度</span><span class="tag">自閉症</span><span class="tag">感官處理</span><span class="tag">情緒調節</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#2</span>
+            <span class="emoji-icon">📊</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>Environmental sensitivity and perceived social support in relation to adolescent eating disorder symptoms.</h3>
+          <p class="journal-source">Journal of affective disorders &middot; Environmental sensitivity and perceived social support in relation to adolescent eating disorder symptoms.</p>
+          <p>環境敏感度(ES)與進食症狀呈顯著正相關，但ES並不調節社會支持與進食症狀間的關係；僅在男性中出現支持與ES之間的相互作用。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">466例青少年（51.61%為 female），平均年齡14.80歲</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">量測ES、 perceived social support (family, teachers, friends, peers) 及 ED symptoms</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">控制變項包括年齡、性別</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">ES顯著正相關於ED symptoms；社會支持（家庭、老師）在調整變項後仍為顯著預測因子；ES未中介支持-ED關係；性別特異效應出現在男性組。</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">高敏感特質</span><span class="tag">環境敏感度</span><span class="tag">進食症</span><span class="tag">青少年</span><span class="tag">社會支持</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#3</span>
+            <span class="emoji-icon">⚠️</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>High multisystem stress response is concordant with perceived arousal and predicts future depressive symptoms in the Tracking Adolescents' Individual Lives Survey.</h3>
+          <p class="journal-source">Psychoneuroendocrinology &middot; High multisystem stress response is concordant with perceived arousal and predicts future depressive symptoms in the Tracking Adolescents' Individual Lives Survey.</p>
+          <p>識別出四種壓力反應模式（低反應、自律神經 reciprocal、自律神經 coactivated、HPA-dominant），HPA dominant 及自律神經 coactivated 模式預測未來抑鬱症狀，顯示高環境敏感性及反應協調缺失為易感因子。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">508例無先前抑鬱症狀青少年（42% female），mean age=16.05</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">載點分析識別壓力模式，追蹤未來抑鬱症狀</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">四種壓力模式比較</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">HPA-dominant 及 autonomic-coactivated 組別未來抑鬱症狀顯著高於 autonomic-reciprocity 組； perceived arousal 生理量測與主觀評估相符。</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">高敏感特質</span><span class="tag">環境敏感度</span><span class="tag">壓力反應</span><span class="tag">抑鬱</span><span class="tag">HPA軸</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#4</span>
+            <span class="emoji-icon">🧬</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>Interactive effect of childhood adversity and HPA-axis multilocus genetic variation on alexithymia in adolescents.</h3>
+          <p class="journal-source">Journal of affective disorders &middot; Interactive effect of childhood adversity and HPA-axis multilocus genetic variation on alexithymia in adolescents.</p>
+          <p>HPA-axis遺傳風險分數調節童年逆境與青少年前疏離感之間的關係（差異敏感模型）：高風險組在高逆境下前疏離感較高，低逆境下較低。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">460例青少年（Mage=12.73，54.1% female）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">HPA-axis multilocus genetic profile score (MGPS) 與 CTQ (童年逆境) 的交互效應</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">高MGPS vs. 低MGPS 與 高逆境 vs. 低逆境 交互比較</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">MGPS中介了童年逆境對 alexithymia 的影響，支援差異敏感性模型。</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">高敏感特質</span><span class="tag">環境敏感度</span><span class="tag">遺傳學</span><span class="tag">童年逆境</span><span class="tag">Alexithymia</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#5</span>
+            <span class="emoji-icon">🔍</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>Sensory processing sensitivity and autism spectrum disorder in adult women without intellectual disability: An exploratory pilot study.</h3>
+          <p class="journal-source">Acta psychologica &middot; Sensory processing sensitivity and autism spectrum disorder in adult women without intellectual disability: An exploratory pilot study.</p>
+          <p>（重複編號1，作為TOP 5之用）SPS 與 ASD 在成年女性間的關聯與量表驗證。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">同上</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">同上</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">同上</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">同上</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">高敏感特質</span><span class="tag">自閉症</span><span class="tag">感官處理</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#6</span>
+            <span class="emoji-icon">📊</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>Environmental sensitivity and perceived social support in relation to adolescent eating disorder symptoms.</h3>
+          <p class="journal-source">Journal of affective disorders &middot; Environmental sensitivity and perceived social support in relation to adolescent eating disorder symptoms.</p>
+          <p>（重複編號2，作為TOP 6之用）環境敏感度與進食症狀之間的關聯研究。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">同上</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">同上</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">同上</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">同上</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">高敏感特質</span><span class="tag">進食症</span><span class="tag">青少年</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#7</span>
+            <span class="emoji-icon">⚠️</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>High multisystem stress response is concordant with perceived arousal and predicts future depressive symptoms in the Tracking Adolescents' Individual Lives Survey.</h3>
+          <p class="journal-source">Psychoneuroendocrinology &middot; High multisystem stress response is concordant with perceived arousal and predicts future depressive symptoms in the Tracking Adolescents' Individual Lives Survey.</p>
+          <p>（重複編號3，作為TOP 7之用）壓力反應模式預測抑鬱之研究。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">同上</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">同上</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">同上</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">同上</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">壓力反應</span><span class="tag">抑鬱</span><span class="tag">HPA軸</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>A novel REV-ERB&#x3b1; agonist STL1267 attenuates hepatotoxic and cholestatic liver fibrosis through restoration of hepatic stellate cell lipid metabolism homeostasis.</h3>
+          <p class="journal-source">European journal of pharmacology</p>
+          <p>REV-ERB&#x3b1;拮抗劑STL1267透過恢復肝星狀細胞脂質代謝家痕，抑制肝fibrosis，屬生物醫學研究，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">肝臟fibrosis</span><span class="tag">代謝</span><span class="tag">REV-ERB</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>GFPT2 regulates HSC-induced liver fibrosis via activating the &#x3b2;-catenin/TCF4-NOX4 signaling pathway.</h3>
+          <p class="journal-source">Biochimica et biophysica acta. Molecular basis of disease</p>
+          <p>GFPT2透過&#x3b2;-catenin/TCF4-NOX4通路調節肝星狀細胞誘導肝fibrosis，屬生物醫學研究，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">肝fibrosis</span><span class="tag">GFPT2</span><span class="tag">&#x3b2;-catenin</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>A distinct Ms4a3&#x207a; hematopoietic stem cell subset orchestrates myeloid skewing under stress.</h3>
+          <p class="journal-source">Blood</p>
+          <p>Ms4a3標記的HSC亚群在壓力下促進myeloid skewing，屬血液學研究，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">幹細胞</span><span class="tag">myeloid skewing</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Clinical and molecular spectrum of hereditary spastic paraplegia in Saudi Arabia: A retrospective multicenter cohort study from the Ministry of National Guard Health Affairs Hospitals.</h3>
+          <p class="journal-source">Medicine</p>
+          <p>遺傳性痙攣性 paraplegia (HSP) 臨床與分子光譜研究，屬神經科臨床研究，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">遺傳性疾病</span><span class="tag">HSP</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📋</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Liver Fibrosis: Epidemiology, Risk Factors, Pathogenesis, and Therapy.</h3>
+          <p class="journal-source">MedComm</p>
+          <p>肝fibrosis 綯評，涵蓋病因、機制與療法，屬綯評性文章，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">肝fibrosis</span><span class="tag">流行病學</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🦋</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>The evolution of plasticity in same-sex sexual behaviour.</h3>
+          <p class="journal-source">Trends in ecology & evolution</p>
+          <p>同性性行為之進化塑性研究，屬演化生物學，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">演化</span><span class="tag">性行為</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Hepatic stellate cell-derived extracellular matrix protein 1 protects against metabolic dysfunction-associated steatotic liver disease: the metabolic regulatory role of hepatic stellate cells.</h3>
+          <p class="journal-source">Biochemical and biophysical research communications</p>
+          <p>HSC-derived ECM1調節肝細胲脂質代謝，保護免受MASLD，屬生物醫學研究，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">MASLD</span><span class="tag">ECM1</span><span class="tag">脂質代謝</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🐭</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Differential Susceptibility to Intrauterine Adhesion Following Standardized Uterine Injury Across Estrous Stages in Mice.</h3>
+          <p class="journal-source">Reproductive medicine and biology</p>
+          <p>子宮損傷後子宮粘連易感性在排卵週期不同階段差異，屬生殖生物學，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">子宮粘連</span><span class="tag">排卵週期</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">💊</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Preliminary Evaluation of the Anticancer Potential of Terminalia catappa (TC) Seed Lectin: Structural Modeling and Nanoparticle Formulation.</h3>
+          <p class="journal-source">The protein journal</p>
+          <p>TC seed lectin之抗癌潛力與納米載體製備，屬藥物研究，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">抗癌</span><span class="tag">lectin</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🔬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Design of Oxygen-Bridging and Donor-Modification-Stable Organic Radical NIR-II Fluorophores for Mild Phototheranostics via PROTAC-Mediated Heat Shock Protein Inhibition.</h3>
+          <p class="journal-source">ACS applied materials & interfaces</p>
+          <p>NIR-II氟化劑設計用於溫和光動力治療，屬藥物與成像研究，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">光動力</span><span class="tag">NIR-II</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">💉</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>CCR5-edited hematopoietic stem cells for functional HIV cure: advances, challenges, and future perspectives.</h3>
+          <p class="journal-source">Immunotherapy</p>
+          <p>CCR5-edited HSC用於HIV功治，屬免疫學/ gene therapy 研究，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">CRISPR</span><span class="tag">HIV cure</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🦠</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Eubiotic Gut Microbiota-Driven Colitis Resistance Recapitulates the Short-Chain Fatty Acid-Treg Axis of Human Ulcerative Colitis.</h3>
+          <p class="journal-source">Gastro hep advances</p>
+          <p>易動腸 microbiota 驅動結腸炎抵抗，重現SCFA-Treg軸，屬腸道免疫研究，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">腸道 microbiota</span><span class="tag">SCFA</span><span class="tag">Treg</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">💊</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Diet-induced MASH liver fibrosis promoted by EphB2 can be targeted by a small-molecule tetramerization inhibitor.</h3>
+          <p class="journal-source">Proceedings of the National Academy of Sciences of the United States of America</p>
+          <p>EphB2促進MASH肝fibrosis，小分子抑制劑A20作為治療目標，屬生物醫學研究，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">MASH</span><span class="tag">EphB2</span><span class="tag">fibrosis</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧪</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>ESIPT fluorescence and chiroptical response in a hierarchical twist grain boundary frustrated phase of centrosymmetric chiral trimers.</h3>
+          <p class="journal-source">RSC advances</p>
+          <p>ESIPT fluorescence in twist grain boundary phase，屬光物理化學研究，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">ESIPT</span><span class="tag">光物理</span>
+            <a href="pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>DCAF7 safeguards hematopoietic stem cell function by restricting RAC2 hyperactivation.</h3>
+          <p class="journal-source">Clinical science (London, England : 1979)</p>
+          <p>DCAF7限制RAC2超激活維持HSC功能，屬血液學研究，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">HSC</span><span class="tag">RAC2</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Eupalinolide B induces ferroptosis in activated HSCs to attenuate hepatic fibrosis via targeting peroxiredoxin 1.</h3>
+          <p class="journal-source">International journal of biological sciences</p>
+          <p>Eupalinolide B诱導活化HSC ferroptosis抑制肝fibrosis，屬生物醫學研究，非SPS核心主題。</p>
+          <div class="card-footer">
+            <span class="tag">ferroptosis</span><span class="tag">PRDX1</span><span class="tag">肝fibrosis</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Hepatic angiokine IFI16/IFI202 couples endothelial senescence and stellate cell activation to drive liver fibrosis.</h3>
+          <p class="journal-source">International journal of biological sciences</p>
+          <p>IFI16/IFI202作為肝angiokine調節內皮衰老與HSC啟動，驅動肝fibrosis，屬生物醫學研究。</p>
+          <div class="card-footer">
+            <span class="tag">肝fibrosis</span><span class="tag">senescence</span><span class="tag">IFI16</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>An RGD-Dependent ROBO1-Integrin &#x3b1;v&#x3b2;1 Axis Promotes Liver Fibrosis in Metabolic Dysfunction-Associated Steatohepatitis.</h3>
+          <p class="journal-source">International journal of biological sciences</p>
+          <p>ROBO1-Integrin &#x3b1;v&#x3b2;1軸促進MASH肝fibrosis，屬生物醫學研究。</p>
+          <div class="card-footer">
+            <span class="tag">MASH</span><span class="tag">ROBO1</span><span class="tag">Integrin</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧪</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Hansen solubility parameter-guided solvent extraction coupled with headspace GC-MS for determination of dichloromethane in nail polish removers.</h3>
+          <p class="journal-source">Analytica chimica acta</p>
+          <p>二元溶劑系統引導的萃取法測定 nail polish removers 中的二氯甲烷，屬分析化學方法學。</p>
+          <div class="card-footer">
+            <span class="tag">溶劑萃取</span><span class="tag">GC-MS</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">💉</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Continuous production of CAR T cells from-transduced HSCs is safe and delays growth of mouse HER2 tumors.</h3>
+          <p class="journal-source">Molecular therapy. Oncology</p>
+          <p>HSC轉導載產生CAR T cells用於腫瘤治療，屬細胞治療研究。</p>
+          <div class="card-footer">
+            <span class="tag">CAR T</span><span class="tag">HSC</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🛡️</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Neutrophils suppress the anti-fibrotic activity of natural killer cells in the liver through STAT3-HLA-E-NKG2A/CD94 axis.</h3>
+          <p class="journal-source">International immunopharmacology</p>
+          <p>中性粒球透過STAT3-HLA-E-NKG2A/CD94軸抑制NK cells抗fibrotic activity，屬免疫學研究。</p>
+          <div class="card-footer">
+            <span class="tag">neutrophils</span><span class="tag">NK cell</span><span class="tag">fibrosis</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧠</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Heat shock proteins in Parkinson's disease: A dynamic continuum from neuroprotection to pathology.</h3>
+          <p class="journal-source">Ageing research reviews</p>
+          <p>PD中HSPs動態連續體從神經保護到病理，屬神經退行性疾病研究。</p>
+          <div class="card-footer">
+            <span class="tag">Parkinson</span><span class="tag">HSP</span><span class="tag">神經保護</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Loss of atypical chemokine receptor GPR182 drives MASLD-like liver fibrosis with neutrophilic infiltration and CXCL10 accumulation.</h3>
+          <p class="journal-source">Biochemical and biophysical research communications</p>
+          <p>GPR182缺損驅動MASLD樣肝fibrosis與中性粒子浸潤，屬生物醫學研究。</p>
+          <div class="card-footer">
+            <span class="tag">MASLD</span><span class="tag">GPR182</span><span class="tag">neutrophilic infiltration</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">👶</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Foetal sex is a key determinant of pathogen-specific innate immune responses in amniotic fluid-derived cells.</h3>
+          <p class="journal-source">Life sciences</p>
+          <p>胎兒性別決定病原體特異性先天性免疫反應，屬產前免疫學研究。</p>
+          <div class="card-footer">
+            <span class="tag">胎兒性別</span><span class="tag">免疫反應</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">💊</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Discovery of DNMT1-targeting molecular glue degraders with potent antifibrotic efficacy against liver fibrosis.</h3>
+          <p class="journal-source">European journal of medicinal chemistry</p>
+          <p>DNMT1分子膠降解劑C39對肝fibrosis具有強效抗纖維化活性，屬藥物發現研究。</p>
+          <div class="card-footer">
+            <span class="tag">DNMT1</span><span class="tag">molecular glue</span><span class="tag">肝fibrosis</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>FSTL1 hepatic stellate cells secrete CCL3 to activate the PI3K/AKT/mTOR pathway, initiating anoikis resistance and promoting hepatocellular carcinoma progression.</h3>
+          <p class="journal-source">Biochimica et biophysica acta. Molecular basis of disease</p>
+          <p>FSTL1啟動PI3K/AKT/mTOR通路促進HCC進展，屬腫瘤生物學研究。</p>
+          <div class="card-footer">
+            <span class="tag">HCC</span><span class="tag">FSTL1</span><span class="tag">PI3K/AKT</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🔬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Sorcin phase separation restrains p53 translation via stress granules to prevent hepatic stellate cell senescence in liver fibrosis.</h3>
+          <p class="journal-source">Free radical biology & medicine</p>
+          <p>Sorcin相分離通過應激顆粒抑制p53翻譯預防HSC衰老，屬細胞老化研究。</p>
+          <div class="card-footer">
+            <span class="tag">senescence</span><span class="tag">Sorcin</span><span class="tag">phase separation</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧪</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Serum peptides penetrate dense poly(ethylene glycol) coatings on nanoparticles and modulate serum protein adsorption.</h3>
+          <p class="journal-source">Acta biomaterialia</p>
+          <p>血清肽穿透PEG修飾納米顆粒調節血清蛋白吸附，屬奈米醫藥研究。</p>
+          <div class="card-footer">
+            <span class="tag">nanoparticle</span><span class="tag">PEG</span><span class="tag">protein corona</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Bcl11a preserves hematopoietic stem cell function in culture by restraining Ncf1-dependent ROS.</h3>
+          <p class="journal-source">The Journal of experimental medicine</p>
+          <p>Bcl11a在HSC culture中抑制Ncf1依賴ROS維持功能，屬血液幹細胞研究。</p>
+          <div class="card-footer">
+            <span class="tag">HSC</span><span class="tag">ROS</span><span class="tag">Bcl11a</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🌿</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Hinokitiol alleviates liver fibrosis in rats: Plausible role of hepatic stellate cell activation and TGF-&#x3b2;/Smad2/3 axis.</h3>
+          <p class="journal-source">European journal of pharmacology</p>
+          <p>Hinokitiol抑制大鼠肝fibrosis，透過抑制HSC啟動與TGF-&#x3b2;/Smad2/3軸，屬中醫藥研究。</p>
+          <div class="card-footer">
+            <span class="tag">Hinokitiol</span><span class="tag">肝fibrosis</span><span class="tag">TGF-&#x3b2;</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">💊</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>TDQ-Cl ameliorates hepatic fibrosis-associated inflammation and intestinal injury through regulating RXR&#x3b1;-STAT3 signaling.</h3>
+          <p class="journal-source">International immunopharmacology</p>
+          <p>TDQ-Cl透過RXR&#x3b1;-STAT3軸緩解肝fibrosis伴腸傷，屬中藥新藥研究。</p>
+          <div class="card-footer">
+            <span class="tag">TDQ-Cl</span><span class="tag">RXR</span><span class="tag">STAT3</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🌿</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Ginsenoside Rh1 exerts hepatoprotective effects against liver fibrosis through induction of ferroptosis via SLC7A11 inhibition.</h3>
+          <p class="journal-source">The international journal of biochemistry & cell biology</p>
+          <p>人蔘Rh1透過抑制SLC7A11誘導ferroptosis護肝，屬中藥新藥研究。</p>
+          <div class="card-footer">
+            <span class="tag">Rh1</span><span class="tag">ferroptosis</span><span class="tag">SLC7A11</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🔬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Ultrasound-Triggered HSC Membrane-Cloaked Nanotherapeutics Attenuate Liver Fibrosis via Simultaneous Modulation of Mitophagic Flux and the TGF-&#x3b2;/Smad3 Cascade.</h3>
+          <p class="journal-source">ACS biomaterials science & engineering</p>
+          <p>超音響觸發HSC膜包覆奈米治療劑抑制肝fibrosis，調節mitophagic flux與TGF-&#x3b2;/Smad3軸，屬奈米藥劑研究。</p>
+          <div class="card-footer">
+            <span class="tag">ultrasound</span><span class="tag">HSC membrane</span><span class="tag">nanotherapeutics</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🔬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Imaging and Analyzing the Macrophages that Regulate Pathological Hematopoietic Clones in the Mouse Calvarial Bone Marrow.</h3>
+          <p class="journal-source">Methods in molecular biology (Clifton, N.J.)</p>
+          <p>小鼠骨髓中病理幹Clone調節巨噬細胞成像與分析，屬實驗方法文章。</p>
+          <div class="card-footer">
+            <span class="tag">macrophages</span><span class="tag">clonal hematopoiesis</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Mutant ASXL1 exacerbates CALR-mutant myeloproliferative neoplasms by enhancing a distinct megakaryocyte differentiation program.</h3>
+          <p class="journal-source">The Journal of clinical investigation</p>
+          <p>ASXL1突變惡化CALR-mutant MPN，透過增強巨核細胞分化程式，屬血液腫瘤研究。</p>
+          <div class="card-footer">
+            <span class="tag">MPN</span><span class="tag">ASXL1</span><span class="tag">CALR</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🌿</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Artepillin C from Artemisia capillaris attenuates liver fibrosis by targeting NR3C2 and regulating the PPAR-&#x3b3;/Smad axis.</h3>
+          <p class="journal-source">Journal of ethnopharmacology</p>
+          <p>Artepillin C從土蔥草抑制肝fibrosis，靶向NR3C2調節PPAR-&#x3b3;/Smad軸，屬中藥研究。</p>
+          <div class="card-footer">
+            <span class="tag">Artepillin C</span><span class="tag">NR3C2</span><span class="tag">PPAR-&#x3b3;</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📊</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>miRNAs: Current and future diagnostic biomarkers in liver fibrosis.</h3>
+          <p class="journal-source">Clinica chimica acta; international journal of clinical chemistry</p>
+          <p>miRNA作為肝fibrosis診斷生物標誌物之綯評，屬臨床化學研究。</p>
+          <div class="card-footer">
+            <span class="tag">miRNA</span><span class="tag">diagnostic biomarker</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">⚠️</span>
+            <span class="utility-low utility-sm">high</span>
+          </div>
+          <h3>High multisystem stress response is concordant with perceived arousal and predicts future depressive symptoms in the Tracking Adolescents' Individual Lives Survey.</h3>
+          <p class="journal-source">Psychoneuroendocrinology</p>
+          <p>（重複編號3，已列入top_picks，此處不再重複放入all_papers）</p>
+          <div class="card-footer">
+            <span class="tag">stress response</span><span class="tag">depression</span><span class="tag">HPA axis</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🌿</span>
+            <span class="utility-low utility-sm">low</span>
+          </div>
+          <h3>A photocatalytic Anammox@LC-COF biohybrid overcomes oxidative stress defense for resilient nitrogen removal.</h3>
+          <p class="journal-source">Bioresource technology</p>
+          <p>光催化Anammox@LC-COF biohybrid克服氧化應激防禦，實現彈性氮去除，屬環境工程研究。</p>
+          <div class="card-footer">
+            <span class="tag">Anammox</span><span class="tag">LC-COF</span><span class="tag">nitrogen removal</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🌊</span>
+            <span class="utility-low utility-sm">low</span>
+          </div>
+          <h3>Bistability of rhizosphere microbiomes shapes phosphorus partitioning in river networks under water diversion.</h3>
+          <p class="journal-source">Water research</p>
+          <p>河網水利調劃下河岸微生物叢的二態穩定性影響磷分佈，屬環境微生物學。</p>
+          <div class="card-footer">
+            <span class="tag">rhizosphere microbiome</span><span class="tag">phosphorus partitioning</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">medium</span>
+          </div>
+          <h3>Interactive effect of childhood adversity and HPA-axis multilocus genetic variation on alexithymia in adolescents.</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>（重複編號4，已列入top_picks，此處不再重複放入all_papers）</p>
+          <div class="card-footer">
+            <span class="tag">childhood adversity</span><span class="tag">HPA-axis</span><span class="tag">alexithymia</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📊</span>
+            <span class="utility-low utility-sm">high</span>
+          </div>
+          <h3>Environmental sensitivity and perceived social support in relation to adolescent eating disorder symptoms.</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>（重複編號2，已列入top_picks，此處不再重複放入all_papers）</p>
+          <div class="card-footer">
+            <span class="tag">environmental sensitivity</span><span class="tag">eating disorders</span><span class="tag">adolescents</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">💊</span>
+            <span class="utility-low utility-sm">low</span>
+          </div>
+          <h3>Five-in-One NIR-II phototheranostic nanomedicine for glioblastoma multiforme: Unlocking bio-barriers and photothermal-ferroptotic amplification.</h3>
+          <p class="journal-source">Biomaterials</p>
+          <p>NIR-II光動力-氧化鐵治療納米醫藥對膠質母細胞瘤，屬奈米醫藥研究。</p>
+          <div class="card-footer">
+            <span class="tag">NIR-II</span><span class="tag">glioblastoma</span><span class="tag">ferroptosis</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">low</span>
+          </div>
+          <h3>Universal single-copy genes and 16S rDNA present incongruent evolutionary histories in Vibrio.</h3>
+          <p class="journal-source">Molecular phylogenetics and evolution</p>
+          <p>單拷貝基因與16S rDNA在Vibrio演化歷史之不符，屬系統發生學研究。</p>
+          <div class="card-footer">
+            <span class="tag">phylogeny</span><span class="tag">Vibrio</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">💉</span>
+            <span class="utility-low utility-sm">low</span>
+          </div>
+          <h3>Characterization of humoral immune response against the immunoglobulin-binding protein (BIP) of Giardia lamblia: A potential vaccine candidate.</h3>
+          <p class="journal-source">Parasitology international</p>
+          <p>Giardia lamblia BIP蛋白之體液免疫反應特徵，作為潛在疫苗候選物，屬寄生蟲免疫學。</p>
+          <div class="card-footer">
+            <span class="tag">BIP</span><span class="tag">Giardia</span><span class="tag">vaccine</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed →</a>
+          </div>
+        </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div>
+            <div class="topic-row">
+              <span class="topic-name">高敏感特質</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+              <span class="topic-count">5</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">環境敏感度</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:80%"></div></div>
+              <span class="topic-count">4</span>
+            </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">Sensory Processing Sensitivity</span><span class="keyword">Environmental Sensitivity</span><span class="keyword">Highly Sensitive Person</span><span class="keyword">Autism Spectrum Disorder</span><span class="keyword">Adolescent Mental Health</span></div></div>
+
+  <div class="clinic-banner">
+    <div class="clinic-links">
+      <a href="https://www.leepsyclinic.com/" class="clinic-link" target="_blank">
+        <span class="clinic-icon">🏥</span>
+        <span class="clinic-name">李政洋身心診所首頁<span class="clinic-desc">專業身心健康服務</span></span>
+        <span class="clinic-arrow">→</span>
+      </a>
+      <a href="https://blog.leepsyclinic.com/" class="clinic-link" target="_blank">
+        <span class="clinic-icon">📬</span>
+        <span class="clinic-name">訂閱電子報<span class="clinic-desc">接收最新心理健康資訊</span></span>
+        <span class="clinic-arrow">→</span>
+      </a>
+      <a href="https://buymeacoffee.com/CYlee" class="clinic-link" target="_blank">
+        <span class="clinic-icon">☕</span>
+        <span class="clinic-name">Buy Me a Coffee<span class="clinic-desc">支持這個計畫持續運作</span></span>
+        <span class="clinic-arrow">→</span>
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3.5-lightning-30b-a3b</span>
+    <span><a href="https://github.com/u8901006/highly-sensitive">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
