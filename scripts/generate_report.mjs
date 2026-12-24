@@ -3,8 +3,8 @@ import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync } from 
 import { join, basename } from "path";
 
 const API_BASE = process.env.NVIDIA_API_BASE || "https://integrate.api.nvidia.com/v1";
-const MODEL_NAME = process.env.NVIDIA_MODEL || "nvidia/nemotron-3-super-120b-a12b";
-const FALLBACK_MODELS = [MODEL_NAME, "nvidia/nemotron-3.5-lightning-30b-a3b"];
+const MODEL_NAME = process.env.NVIDIA_MODEL || "nvidia/nemotron-3.5-lightning-30b-a3b";
+const FALLBACK_MODELS = [...new Set([MODEL_NAME, "nvidia/nemotron-3.5-lightning-30b-a3b", "nvidia/nemotron-3-ultra-550b-a55b"])];
 const MAX_TOKENS = 16384;
 const TIMEOUT_MS = 660000;
 
@@ -170,6 +170,10 @@ ${papersText}
           const errText = await resp.text().catch(() => "");
           console.error(`[ERROR] HTTP ${resp.status}: ${errText.slice(0, 200)}`);
           if (resp.status === 429) continue;
+          if (resp.status >= 500 && attempt < 2) {
+            await new Promise(r => setTimeout(r, 15000));
+            continue;
+          }
           break;
         }
         const data = await resp.json();
@@ -189,6 +193,11 @@ ${papersText}
           continue;
         }
         console.error(`[ERROR] ${model} failed: ${e.message}`);
+        // Network drops and timeouts are usually temporary: retry the same model.
+        if (attempt < 2) {
+          await new Promise(r => setTimeout(r, 15000));
+          continue;
+        }
         break;
       }
     }
