@@ -1,0 +1,757 @@
+{
+  "date": "2027-01-02",
+  "count": 50,
+  "papers": [
+    {
+      "pmid": "[object Object]",
+      "title": "DNA barcoding-based paired daughter cell analysis reveals division preferences of hematopoietic stem cells.",
+      "journal": "Stem cell reports",
+      "date": "2026 Dec 31",
+      "abstract": "Hematopoietic stem cells (HSCs) maintain the stem cell pool and produce mature blood cells through three distinct daughter cell fate outcomes: stem-stem, stem-progenitor, and progenitor-progenitor. A paired daughter cell (PDC) assay combined with single-cell transplantation compares the lineage outputs of two HSC daughter cells. However, single-cell transplantation precludes large-scale analysis of daughter cell pairs, as only one cell can be transplanted per recipient. Here, we developed a DNA barcoding-based PDC assay to overcome this limitation, enabling large-scale analysis of 476 HSC daughter cell pairs and statistically demonstrating that daughter cell fates are biased toward stem-stem and progenitor-progenitor outcomes rather than stem-progenitor outcomes. These findings indicate that HSC daughter cell fates preferentially exhibit concordant outcomes. Integration of single-cell RNA sequencing with DNA barcoding revealed a low-output HSC subset biased toward stem-stem outcomes with distinct transcriptional signatures. Overall, our analysis statistically characterizes daughter pair fate outcomes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "DNA barcode",
+        "asymmetric division",
+        "hematopoietic stem cell",
+        "paired daughter cell"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Environmental exposure and hepatic fibrosis: from epidemiological insights to toxicological mechanisms and research prospects.",
+      "journal": "Ecotoxicology and environmental safety",
+      "date": "2026 Dec 31",
+      "abstract": "Hepatic fibrosis, the final common pathway of chronic liver diseases, affects hundreds of millions worldwide. Although traditional risk factors such as viral hepatitis and alcohol consumption are well-recognized, emerging evidence implicates environmental pollutants as an independent driver of hepatic fibrosis. Hepatic stellate cells (HSCs) activation, culminating in the excessive synthesis and deposition of extracellular matrix (ECM), constitutes the critical cellular mechanism that underlies the pathogenesis and progression of hepatic fibrosis. Therefore, the current review aims to contribute to the further understanding of environmental exposure and hepatic fibrosis by characterizing environmental pollutants and the effect on HSCs activation and ECM. Here, the epidemiological and animal study evidence of environmental toxicants exposure and hepatic fibrosis was firstly summarized. Contaminants including heavy metals and persistent organic pollutant and plastic additives have been repetitively associated with hepatic fibrosis, whereas emerging contaminants such as perfluoroalkyl substances and micro(nano)plastics have also been found significantly associated with an increased risk of hepatic fibrosis. This review also examines the toxicological mechanisms of hepatic fibrosis induced by environmental toxicants, including signaling disruption, transcriptional dysregulation, altered cell fate decisions, and epigenetic modifications. Additionally, the advances and challenges in methodology of hepatic fibrosis induced by environmental toxicants were further discussed. This study synthesizes the current understanding of environmental toxicants in the etiology of hepatic fibrosis, and informs the development of targeted prevention and therapeutic strategies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Environmental toxicants",
+        "Hepatic fibrosis",
+        "Hepatic stellate cells",
+        "Hepatotoxicity"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "DDX1 Safeguards Hematopoietic Stem Cell Homeostasis by Resolving DNA G-quadruplexes to Coordinate Mitochondrial Quality Control.",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "date": "2026 Dec 31",
+      "abstract": "Hematopoietic stem cells (HSCs) require rigorous mitochondrial quality control to maintain quiescence and self-renewal, but how mitochondrial DNA (mtDNA) stability and mitophagy are coordinated remains unclear. Here, we identify DDX1 as a dual-compartment G-quadruplex (G4) helicase with relatively higher expression in primitive hematopoietic cells. Conditional deletion of Ddx1 in mice causes rapid bone marrow failure, loss of HSC quiescence, and impaired self-renewal. Mechanistically, DDX1 deficiency leads to mtDNA damage and impaired mtDNA replication homeostasis due to unresolved G4 structures. Simultaneously, DDX1 loss promotes G4 accumulation in the first intronic region of Pink1, repressing its transcription and impairing mitophagy, leading to impaired mitochondrial clearance and increased HSC apoptosis. Restoring PINK1 partially rescues HSC function and delays, but does not prevent, mortality, indicating that defective mitophagy is a key pathogenic event alongside mtDNA instability. Moreover, DDX1 accumulates in mitochondria upon irradiation and confers radioprotection; enhancing DDX1 activity or mitophagy alleviates radiation injury, whereas G4 stabilization exacerbates it. Collectively, these findings establish DDX1 as a dual regulator that couples mtDNA integrity with PINK1-dependent mitophagy via G4 resolution, revealing a targetable axis for mitigating hematopoietic failure and radiation-induced damage.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "DDX1",
+        "G&#x2010;quadruplex",
+        "hematopoietic stem cells",
+        "mitochondrial quality control",
+        "mitophagy"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Phenological shifts beyond thermal expectations in amphibians, birds, and insects in China.",
+      "journal": "Conservation biology : the journal of the Society for Conservation Biology",
+      "date": "2026 Dec 31",
+      "abstract": "Global phenological events have shifted markedly in recent decades, yet how local anthropogenic stressors interact with temperature to reshape seasonal timing remains poorly understood. We combined nationwide phenological monitoring from China (1992-2009), spanning Amphibia, Aves, and Insecta, with theory-specified, year-adjusted piecewise structural equation models; spatially cross-validated machine learning; and site-level tracking-lag analyses. Animal phenology shifted toward earlier spring appearance and later autumn disappearance (mixed-model temporal trends, p&#xa0;<&#xa0;0.001 and p&#xa0;<&#xa0;0.01). Temperature was the strongest and most consistent correlate of timing (standardized &#x3b2;&#xa0;=&#xa0;-0.59 for appearance and +0.17 for disappearance, both p&#xa0;<&#xa0;0.001), but nonclimatic factors were also associated with phenological changes: greater forest aggregation with earlier appearance (&#x3b2;&#xa0;=&#xa0;-0.07), cropland with later appearance (&#x3b2;&#xa0;=&#xa0;+0.06), impervious surface with earlier disappearance (&#x3b2;&#xa0;=&#xa0;-0.17), and artificial light at night with later disappearance (&#x3b2;&#xa0;=&#xa0;+0.10). Site-level shifts departed from thermal expectations, advancing faster than local spring warming required (overshooting) and delaying beyond autumn thermal expectations (overdelaying); these lags were strongest in Aves (median&#xa0;=&#xa0;-0.20 and +0.21&#xa0;days/year, both p&#xa0;<&#xa0;0.001). Taxa differed in environmental sensitivity, with Insecta being more sensitive than Aves to air pollution (mean difference&#xa0;=&#xa0;0.23, p&#xa0;=&#xa0;0.031). Once site-level leakage was removed, machine-learning models generalized poorly across space (held-out R&#xa0;=&#xa0;0.32 for Aves appearance and near zero or negative elsewhere), so we treated them as exploratory, although temperature remained the most validation-consistent predictor. Phenological change was not reducible to thermal forcing alone and involved contribut",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "anthropogenic stressors",
+        "aprendizaje autom&#xe1;tico",
+        "cambio clim&#xe1;tico",
+        "climate change",
+        "estresores antropog&#xe9;nicos",
+        "fenolog&#xed;a",
+        "machine learning",
+        "modelo de ecuaci&#xf3;n estructural",
+        "phenology",
+        "structural equation model",
+        "urbanizaci&#xf3;n",
+        "urbanization",
+        "&#x4eba;&#x4e3a;&#x80c1;&#x8feb;&#x56e0;&#x5b50;",
+        "&#x57ce;&#x5e02;&#x5316;",
+        "&#x673a;&#x5668;&#x5b66;&#x4e60;",
+        "&#x6c14;&#x5019;&#x53d8;&#x5316;",
+        "&#x7269;&#x5019;",
+        "&#x7ed3;&#x6784;&#x65b9;&#x7a0b;&#x6a21;&#x578b;"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Heterogeneity in sensory processing sensitivity: Two high-sensitivity subtypes and domain-specific susceptibility in preschoolers.",
+      "journal": "Child development",
+      "date": "2026 Dec 31",
+      "abstract": "Sensory Processing Sensitivity (SPS) is conceptualized as a marker of differential susceptibility. However, the specific susceptibility patterns observed have varied across studies and may stem from heterogeneity within the high-sensitivity population and domain specificity in susceptibility patterns. The present study employed the Highly Sensitive Child Assessment System (HSC-AS) to assess SPS in 202 Chinese preschoolers (M = 4.13 years, 51% boys). Latent profile analysis revealed four distinct sensitivity profiles: Low Sensitivity, Medium Sensitivity, Overt High Sensitivity, and Covert High Sensitivity. Although the two high-sensitivity profiles shared comparably high overall sensitivity, children with Overt High Sensitivity displayed pronounced behavioral distress to sensory and social stimuli, whereas those with Covert High Sensitivity showed behaviorally inhibited expression. Heart rate variability data further revealed that children with Covert High Sensitivity exhibited significantly lower task-phase parasympathetic activity than low-sensitivity children, suggesting that their restrained behavioral expression may coexist with heightened internal physiological arousal. Multi-group analyses revealed subtype- and domain-specific susceptibility: the Overt High Sensitivity group showed differential susceptibility in cognitive flexibility and externalizing behaviors, whereas the Covert High Sensitivity group showed diathesis-stress patterns in internalizing behaviors. These findings highlight phenotypic heterogeneity within SPS, offering a potential explanation for mixed evidence in differential susceptibility theory.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "differential susceptibility",
+        "domain specificity",
+        "environmental sensitivity",
+        "highly sensitive subtype",
+        "sensory processing sensitivity"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Bisphenol S Induces Hepatic Stellate Cell Activation and Promotes Liver Fibrosis via the ROS/RAS/ERK Signaling Pathway.",
+      "journal": "Journal of biochemical and molecular toxicology",
+      "date": "2027 Jan",
+      "abstract": "Liver fibrosis (LF) represents the primary pathological sequela of chronic liver injury, characterized by the excessive deposition of extracellular matrix, which ultimately progresses to liver cirrhosis and even hepatocellular carcinoma. Bisphenol S (BPS) serves as a substitute for bisphenol A, extensively utilized in plastic products; however, its hepatotoxic effects and underlying mechanisms remain elusive. To evaluate BPS-induced liver injury and fibrotic effects at the animal level, a BPS-exposed mouse model was established, with serum biochemical assays, histopathological staining, and Western blot (WB) conducted to detect the expressions of fibrosis-related proteins. At the cellular level, the impacts of BPS on the proliferation, migration, invasion, and oxidative stress of hepatic stellate cells (HSCs) were detected via CCK-8, Transwell, malondialdehyde, and ROS fluorescent probe assays. WB was employed to dissect the expression of components in the ROS/RAS/ERK pathway and associated fibrosis markers. Furthermore, a co-culture system of HSCs and hepatocytes was constructed. The proliferation of hepatocytes and the expression of apoptosis-related proteins were detected via CCK-8 and WB, while the expression of inflammatory cytokines IL-1&#x3b2; and CCL2 was quantified via ELISA. In BPS-exposed mice, the liver-to-body weight ratio, serum levels of ALT, AST, and ALP were elevated, and the expression of fibrosis markers was markedly upregulated, which markedly induced LF in mice. In vitro experiments unveiled that BPS activated the RAS/ERK pathway via ROS accumulation, promoting the activation, migration, and invasion of HSCs, thereby exacerbating hepatocyte damage. BPS induces the activation of HSCs via the ROS/RAS/ERK pathway, thereby promoting LF. Novel insights into the hepatotoxic mechanism of BPS are provided, and potential therapeutic targets for LF are identified.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "RAS/ERK pathway",
+        "bisphenol S",
+        "hepatic stellate cells",
+        "liver fibrosis",
+        "reactive oxygen species"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Clonal Dynamics of Hematopoietic Stem Cells after Transplantation: Tracing Technologies, Mechanisms and Clinical Prospects.",
+      "journal": "Experimental hematology",
+      "date": "2026 Dec 29",
+      "abstract": "Hematopoietic stem cells (HSCs) are the foundational cell population responsible for maintaining long-term homeostasis and driving stress-induced hematopoietic reconstitution. Since the successful implementation of HSC transplantation (HSCT) over the last half century, this technology has evolved into a vital therapeutic strategy for treating hematologic malignancies, immune disorders, and specific genetic diseases, representing one of the most classic and established clinical applications of stem cells. Traditionally, human transplantation strategies and graft assessments have predominantly relied on quantitative bulk metrics, such as total mononuclear cell and CD34hematopoietic stem and progenitor cell (HSPC) counts, lacking clonal contribution and precise qualitative control indicators of grafts. Recently, rapid advancements in high-throughput sequencing and single-cell technologies have enabled the tracking and analysis of individual HSCs and their progeny at the clonal level to monitor their dynamic changes in vivo. This review focuses on recent clonal-level HSC studies conducted in both animal models and clinical patients. We systematically summarize the clonal dynamics of hematopoietic reconstitution, the regulatory mechanisms governing HSC fate decisions, and the implications of these findings for clinical practice. These insights provide new perspectives for understanding hematopoietic homeostasis, aging, stress reconstitution, and gene mutation-driven clonal dominance, while offering a novel scientific basis for optimizing clinical diagnostic and therapeutic strategies related to HSCT.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Clonal dynamics",
+        "Hematopoietic stem cells",
+        "Heterogeneity",
+        "Lineage tracing",
+        "Transplantation"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "P ,Decoding liver fibrosis resolution: Single-cell RNA-seq identifies interferon-related transcriptional responses associated with sulfonated HMGB1.",
+      "journal": "Cellular and molecular gastroenterology and hepatology",
+      "date": "2026 Dec 29",
+      "abstract": "BACKGROUND: Liver fibrosis involves excessive extracellular matrix (ECM) deposition. We previously demonstrated that sulfonated high-mobility group box-1 ([SO] HMGB1) promotes fibrosis resolution. We used single-cell RNA sequencing (scRNA-seq) to examine its effects on liver cell populations and interactions during resolution. METHODS: Mice received CClto induce fibrosis, followed by 7 days of resolution with or without [SO] HMGB1. scRNA-seq was performed. RESULTS: [SO] HMGB1 treatment reduced hepatic macrophage (MF) and neutrophil (NF) infiltration and was associated with decreased inflammatory signaling. Hepatocytes showed increased enrichment of energy and bile acid metabolic pathways, with HNF4A and MYC as candidate upstream regulators. [SO] HMGB1 further suppressed ECM-related and inflammatory gene programs in activated HSCs, and increased Tcf21 expression in both quiescent and activated HSCs. Interferon (IFN)-response signatures increased in quiescent HSCs but decreased in activated HSCs. MF subsets showed IFN-related pathway enrichment, with shared leading-edge genes implicating IRF-STAT transcriptional networks. Cell-cell communication analysis suggested reduced predicted HSC-MF interactions. Treatment of primary hepatocytes with [SO] HMGB1 increased IFN-related gene expression, whereas treatment of culture-activated HSCs reduced the expression of several IFN-related transcripts and Col1a1 expression while increasing Tcf21 expression. CONCLUSIONS: [SO] HMGB1 treatment during fibrosis resolution was associated with reduced inflammatory and fibrogenic transcriptional signatures, enhanced metabolic pathway enrichment in hepatocytes, and cell-type-specific modulation of IFN-related transcriptional responses. Thus, enhancing [SO] HMGB1 signaling or mimicking its effects may represent a novel therapeutic strategy to accelerate fibrosis resolution. The identification of cell-type-specific IFN-related transcriptional responses and increased Tcf21 expression provides",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "IFN",
+        "Tcf21",
+        "[SO(3)] HMGB1",
+        "scRNA-seq"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Proteostasis remodeling across development defines fetal, neonatal, and adult hematopoietic stem cell states.",
+      "journal": "Developmental cell",
+      "date": "2026 Dec 29",
+      "abstract": "Hematopoietic stem cells (HSCs) must preserve protein homeostasis (proteostasis) despite dramatic developmental changes in proliferative and biosynthetic demands, yet regulation of proteostasis control across development is poorly understood. Here, we show developing mouse HSCs operate through stage-specific proteostasis programs differing from those in adulthood. Using quantitative in vivo assays across development, we uncover an unanticipated decoupling between protein synthesis and quality control in embryonic stages. Fetal HSCs experience elevated protein synthesis and increased burden of unfolded/misfolded proteins with engagement of stress-buffering and protein degradation pathways that are largely dispensable in young adult HSCs. Fetal HSCs activate heat shock factor 1 (Hsf1), and loss of Hsf1 reduces HSC size, increases aggregate density, and triggers transcriptional remodeling of proteostasis pathways, while impairing regenerative fitness. Together, these findings define previously unrecognized mechanisms by which developing HSCs manage the proteome and reveal a developmental gradient in proteostasis control that shapes HSC maturation across ontogeny.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "HSF1",
+        "developmental hematopoiesis",
+        "hematopoietic stem cell",
+        "misfolded protein",
+        "protein aggregation",
+        "protein homeostasis",
+        "proteostasis"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Protein Ligand Field and Environmental Contributions to Electron Spin Decoherence in Low-Symmetry Ferric Hemes.",
+      "journal": "Inorganic chemistry",
+      "date": "2026 Dec 29",
+      "abstract": "Electron spin coherences in paramagnetic molecules have emerged as a promising quantum sensing platform due to their inherent environmental sensitivity. The geometric and electronic structures of molecular quantum bits (qubits) can be synthetically modified to control both coherence properties and compatibility with desired microenvironments. Comparing synthetic and biomolecular qubits offers a route to developing detailed structure-coherence relationships regarding decoherence mechanisms and, thus, potential sensing modalities. Here, we investigated the 10 K decoherence anisotropy of three different low-spin, S = 1/2 Fe(III) systems: horse heart cytochrome c, a bis(imidazole) synthetic porphyrin, and cytochrome c with exogenous imidazole introduced to furnish axial histidine/imidazole ligation. A concave up anisotropy pattern elucidated a hyperfine-dominated decoherence mechanism across the three systems. A previous model for hyperfine-dominated decoherence in axial symmetry was expanded to these low-symmetry, rhombic hemes. Comparisons across the three complexes further revealed ligand-field electronic structure as a key factor for understanding the relative rates of electron spin decoherence in metalloproteins and suggested a tunable balance between prolonging coherence and sensitivity to the surrounding nuclear-spin environment. Finally, this work also provided a path toward the deconvolution of first vs second coordination sphere effects on decoherence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": []
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Hepatic Glucocorticoids Bridge Tissue Repair, Hematopoiesis, and Tumor Immunity.",
+      "journal": "Cancer research",
+      "date": "2026 Dec 29",
+      "abstract": "Metastasis drives up to 90% of cancer-related deaths, and the liver is among the most frequent metastatic sites. Despite advances such as immune checkpoint inhibitors, patients with liver metastases (LM) experience significantly poorer outcomes. Once viewed as locally immunosuppressive niches, LM are now recognized as dominant drivers of systemic tumor immune tolerance, yet how hepatic lesions disable antitumor immunity at distant sites remains unclear. In Science, Pan and colleagues identify an unexpected role for recruited hematopoietic stem cells, showing across multiomic profiling, murine models, and human cohorts that LM co-opts conserved adult hepatic extramedullary hematopoiesis to activate glucocorticoid signaling and broad immunosuppression. Kupffer cells secrete CCL7 to recruit CCR1&#x207a; bone marrow-derived HSCs into the periportal niche, where they are reprogrammed into Muc13&#x207a; LM-associated HSCs. Driven by CREB, LM-HSCs adopt a myeloid-biased fate generating ANXA1&#x207a;CKAP4&#x207a;HSD11B1&#x207a; immature neutrophils that regenerate active GC locally, driving GC receptor occupancy at Pdcd1, Havcr2, and Tigit and inducing anergy in CD8&#x207a; T and natural killer cells. This Spotlight frames their findings within glucocorticoid biology, metastasis-directed immunotherapy, and uncoupling ICI efficacy from toxicity to break immune tolerance, while outlining biomarker, timing, and safety strategies for clinical translation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": []
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "KLF2 antagonizes TGF-&#x3b2;-induced myofibroblastic hepatic stellate cell transdifferentiation and mitigates the immunosuppressive niche in HCC through chromatin epigenetic regulation.",
+      "journal": "Journal of molecular cell biology",
+      "date": "2026 Dec 29",
+      "abstract": "The transition of hepatic stellate cells (HSCs) into myofibroblastic HSCs (myHSCs) serves as a pivotal driver of hepatocellular carcinoma (HCC) progression by potentiating tumor cell malignancy and fostering an immunosuppressive tumor microenvironment (TME). transforming growth factor-&#x3b2; (TGF-&#x3b2;) acts as a core cytokine governing myHSC transdifferentiation. However, how this pro-tumoral cascade is fine-tuned remains elusive. Here, we identify Kr&#xfc;ppel-like factor 2 (KLF2) as a critical regulator that inhibits myHSC formation and suppresses the immunosuppressive niche in HCC by attenuating TGF-&#x3b2; signaling. Integrative analyses of multi-omics HCC datasets showed that KLF2 expression is predominantly enriched in the tumor stroma and positively correlates with myHSC signature genes. Interestingly, TGF-&#x3b2; upregulates KLF2 expression in HSCs through Smad2/3-mediated promoter activation. Functionally, in vivo genetic ablation of Klf2 in HSCs significantly accelerated the growth of primary HCC in mice, facilitated the accumulation of myHSCs and SPP1+ pro-tumoral macrophages, and impaired the infiltration of cytotoxic CD8+ T cells. Conversely, KLF2-overexpressing HSCs slowed HCC xenograft growth in nude mice and reduced myHSC abundance and CD206+ macrophage infiltration in the TME, relative to vector controls. In vitro functional assays further verified that KLF2 blunts HSC-induced tumor cell proliferative and invasive capabilities. Mechanistically, KLF2 represses the transcription of TGFB1 and TGFB2 genes by reducing the chromatin accessibility at the promoters, and on the other hand, KLF2 competitively binds to the acetyltransferase PCAF/KAT2B against Smad2/3, thereby reducing the levels of active histone marks H3K27 acetylation and H3K18 lactylation, which attenuates TGF-&#x3b2;-mediated transcription of myofibroblastic genes and subsequent myHSC transformation. Collectively, our findings delineate a TGF-&#x3b2;-KLF2 negative feedback loop in HSCs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Hepatocellular carcinoma (HCC)",
+        "KLF2",
+        "TGF-&#x3b2; signaling",
+        "immunosuppressive TME",
+        "myofibroblastic hepatic stellate cells (myHSCs)"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Differential susceptibility of clinical MDR ESKAPE pathogens to commercial disinfectants: an in vitro comparative study.",
+      "journal": "The Journal of hospital infection",
+      "date": "2026 Dec 28",
+      "abstract": "BACKGROUND: Disinfection is a critical component of infection-control pipelines. There is emerging evidence of disinfectant tolerance in multidrug-resistant (MDR) ESKAPE pathogens (Enterococcus faecium, Staphylococcus aureus, Klebsiella pneumoniae, Acinetobacter baumannii, Pseudomonas aeruginosa, E. coli). Efficacy evaluation of commercial disinfectants is often done against standard strains. Clinical strains may acquire mechanisms that confer greater disinfectant tolerance, highlighting their importance in efficacy studies. METHOD: This study evaluated five disinfectants under four categories (HO, chlorine, peracetic acid, bioflavonoid) against 56 clinical MDR ESKAPE isolates and 14 AR-bank MDR strains. All clinical isolates were tested for their phenotypic/genotypic antibiotic susceptibility using Vitek-2 or broth microdilution and PCR. Disinfectants were evaluated for their efficacy using minimum bactericidal concentration (MBC), Logreductions, and time-kill assays in planktonic form. RESULT: A relatively lower baseline susceptibility/higher MBC presented as a fraction of recommended concentrations was observed for peracetic acid-based (0.38-0.75) and chlorine-based disinfectants (0.31-0.63). The AR bank strains of gram-negative isolates have a lower baseline susceptibility than their clinical counterparts for peracetic acid and bioflavonoid (P. aeruginosa and E. coli) disinfectants. HOand chlorine-based formulations showed superior logreductions (3.4 &#xb1; 0.07 to 4.9 &#xb1; 0.11) and a faster initial killing rate (3.4 - 4.6 logreductions/minute) compared to peracetate (and bioflavonoid disinfectants (2.5 &#xb1; 0.06 to 4.2 &#xb1;0.57; 2.4 to 4.0 logreductions/minute) for the majority of isolates. Maximum bactericidal activity was observed during the initial 60 seconds. CONCLUSION: Findings highlight the importance of appropriate dilution, contact time and disinfectant selection, considering the type of bacterial load to optimise infection control strategies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Disinfectant efficacy",
+        "ESKAPE",
+        "Infection control",
+        "clinical isolates",
+        "multidrug-resistant"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Water-Graphene Coupling Enables Photoinduced Carrier Accumulation via a Commensurate Polar Interfacial Motif.",
+      "journal": "ACS applied materials & interfaces",
+      "date": "2026 Dec 28",
+      "abstract": "Interfacial water is commonly treated as a passive dielectric or adsorbate at graphitic and graphene-based interfaces, although its molecular-level interactions can strongly influence wetting, charge redistribution, and functionality. Here, we establish that graphene-mediated confinement enables interfacial water to function as a photoresponsive polar medium supporting persistent, spatially resolved photoinduced carrier accumulation under ambient conditions. On mechanically exfoliated, stacked submicrometer graphene nanoflakes, we combine two complementary spatially resolved readouts: Kelvin probe force microscopy carrier-density mapping, exploiting graphene's environmental sensitivity, and atomic force microscopy topography and phase contrast, probing wetting-related surface responses. These measurements reveal layer-asymmetric microscopic wettability, discrete confined-water layers approximately 3.7 &#xc5; thick, and a built-in effective polarization quantitatively visualized as oppositely signed carrier densities across the stacked interface. Repeated-pulsed-light excitation produces cumulative carrier accumulation that is selectively enhanced in water-containing regions, depends on the excitation wavelength, and persists in a quasi-steady state for at least two weeks without an externally applied electric field. The preferential alignment of triangular carrier-density domain boundaries with straight flake edges expected to follow crystallographic high-symmetry directions provides an additional constraint consistent with lattice-coupled interfacial organization. Integrated experimental and computational analyses indicate that graphene-mediated confinement shifts the balance of interfacial interactions from centrosymmetric water-water hydrogen-bond compensation toward water-graphene coupling. Ab initio molecular dynamics and van der Waals density functional theory support a highly puckered, lattice-commensurate, non-centrosymmetric bilayer as a physically consiste",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Kelvin probe force microscopy",
+        "commensurate registry",
+        "confined interfacial water",
+        "graphene&#x2212;water interface",
+        "interfacial polarization",
+        "optically addressable charge storage",
+        "photoinduced carrier accumulation"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "A novel REV-ERB&#x3b1; agonist STL1267 attenuates hepatotoxic and cholestatic liver fibrosis through restoration of hepatic stellate cell lipid metabolism homeostasis.",
+      "journal": "European journal of pharmacology",
+      "date": "2027 Jan 30",
+      "abstract": "Fibrogenic activation of hepatic stellate cells (HSCs) represents a pathological state transition accompanied by disruption of cellular metabolic identity. Particularly, the loss of lipid storage capacity is a defining feature of activated HSCs, suggesting its restoration may represent a therapeutic strategy. Although REV-ERB&#x3b1; is a potential anti-fibrotic target, previous studies largely relied on first-generation agonists (e.g., SR9009) whose receptor-independent activities complicated interpretations. Here, we investigated this concept using STL1267, a novel REV-ERB&#x3b1; agonist with improved pharmacological properties. STL1267-mediated activation of REV-ERB&#x3b1; was validated via dual-luciferase reporter assays and endogenous target gene analysis. Anti-fibrotic efficacy was evaluated in vitro (TGF-&#x3b2;1-stimulated LX-2&#x202f;cells) and in vivo across two etiologically distinct models: CCl-induced toxic and DDC-induced cholestatic fibrosis. Mechanisms were explored using transcriptomic profiling, NR1D1 silencing, and PPAR&#x3b3; inhibition. STL1267 markedly suppressed TGF-&#x3b2;1-induced HSC activation in a REV-ERB&#x3b1;-dependent manner. In vivo, STL1267 significantly reduced collagen accumulation, hepatic hydroxyproline content, inflammatory responses, and fibrogenic marker expression in both models. Transcriptomic profiling revealed prominent enrichment of lipid metabolism and PPAR signaling pathways. Furthermore, STL1267 partially restored HSC lipid storage by increasing expression of lipid droplet-associated genes, while suppressing the expression of genes involved in de novo lipogenesis and sterol biosynthesis. These metabolic effects were attenuated by REV-ERB&#x3b1; silencing or pharmacological inhibition of PPAR&#x3b3;. This study identifies STL1267 as a pharmacological activator of REV-ERB&#x3b1; that attenuates toxic and cholestatic liver fibrosis by restoring HSC metabolic homeostasis. These findings establish the restoration of HSC lip",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Hepatic stellate cells",
+        "Lipid homeostasis",
+        "Liver fibrosis",
+        "REV-ERB&#x3b1;",
+        "STL1267"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Liver Fibrosis: Epidemiology, Risk Factors, Pathogenesis, and Therapy.",
+      "journal": "MedComm",
+      "date": "2027 Jan",
+      "abstract": "Liver fibrosis is a dynamic wound-healing response to chronic hepatic injury and the principal substrate of cirrhosis, portal hypertension, liver failure, and hepatocellular carcinoma. Its global burden is reshaped by viral hepatitis, alcohol-associated liver disease, cholestatic and autoimmune disorders, and metabolic dysfunction-associated steatotic liver disease. These etiologies differ in initiating lesions but converge on hepatocyte stress, immune activation, hepatic stellate cell (HSC) activation, extracellular matrix (ECM) remodeling, and vascular dysfunction. However, current reviews rarely integrate etiological diversity with the multicellular mechanisms governing fibrosis and its reversibility. This review maps the epidemiology, etiological spectrum, and shared risk architecture of major chronic liver diseases, positioning metabolic dysfunction as a cross-etiological amplifier rather than a universal cause. We examine how lipotoxicity, glucotoxicity, organelle stress, and hepatocyte-derived signals establish a fibrogenic niche, and how immunometabolism reprograms HSCs, macrophages, sinusoidal endothelial cells, neutrophils, and lymphocytes. We analyze niche persistence, plasticity, matrix remodeling, and fibrosis regression, and evaluate therapies spanning etiology control, systemic metabolic intervetion, niche-targeted pharmacotherapy, targeted delivery, gene-based approaches, and traditional Chinese medicine. This framework connects epidemiology, immunometabolism, tissue mechanics, and therapeutic validation to show that fibrosis initiation, persistence, and reversibility reflect distinct processes, supporting mechanism-based risk stratification and antifibrotic development.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "alcohol&#x2010;associated liver disease (ALD)",
+        "antifibrotic therapy",
+        "fibrosis regression",
+        "hepatic stellate cells (HSCs)",
+        "immunometabolism",
+        "lipotoxicity",
+        "liver fibrosis",
+        "metabolic dysfunction&#x2010;associated steatotic liver disease (MASLD)"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Hepatic stellate cell-derived extracellular matrix protein 1 protects against metabolic dysfunction-associated steatotic liver disease: the metabolic regulatory role of hepatic stellate cells.",
+      "journal": "Biochemical and biophysical research communications",
+      "date": "2027 Jan 18",
+      "abstract": "Extracellular matrix protein 1 (ECM1) is highly expressed in quiescent hepatic stellate cells (HSCs) and maintains liver homeostasis; however, its role in hepatocyte lipid metabolism remains unclear. Here, we investigated the role of HSC-derived ECM1 in hepatocyte lipid metabolism in metabolic dysfunction-associated steatotic liver disease. ECM1 expression was examined in public transcriptomic datasets and lipid-overloaded NIH/3T3 fibroblasts. HSC-specific Ecm1 knock-in mice fed a high-fat diet (HFD) for 12 weeks and ECM1-treated hepatocytes were used to assess its in vivo and paracrine functions, respectively. Hepatic ECM1 expression was reduced in patients with fatty liver (GSE126848) and in NIH/3T3 cells exposed to oleic/palmitic acid at both the mRNA and protein levels. Conditioned medium from ECM1-overexpressing LX-2&#x202f;cells reduced the expression of lipogenic genes (SREBF1, ACACB, SCD1) in the human hepatocyte cell line THLE-2, while recombinant mouse ECM1 attenuated lipid accumulation and lipogenic gene expression in mouse hepatocytes. HSC-specific Ecm1 overexpression in HFD-fed mice reduced serum ALT and AST levels, ameliorated dyslipidemia, improved glucose tolerance, and alleviated hepatic steatosis and lipid deposition, with reduced hepatic triglyceride content and lipogenic gene expression. Inflammation was also attenuated, as shown by reduced hepatic CD68-positive areas, serum MCP-1, and pro-inflammatory gene expression. Immunoprecipitation-mass spectrometry (IP-MS) and reciprocal co-IP identified aminopeptidase N (ANPEP) as an ECM1-interacting protein; ANPEP overexpression promoted, whereas its silencing suppressed, lipogenic gene expression in hepatocytes. These findings identify HSC-derived ECM1 as a regulator of hepatic lipid homeostasis and suggest a potential role for ANPEP in ECM1-mediated regulation of hepatocyte lipid metabolism.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "ANPEP",
+        "ECM1",
+        "Hepatic stellate cells",
+        "Lipid metabolism",
+        "MASLD"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Spectral phasor analysis of hyperspectral images reveals environment-dependent fluorescence states of nile blue in muscle tissue.",
+      "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+      "date": "2027 Mar 15",
+      "abstract": "Nile Blue (NB), an oxazine dye with pronounced solvatochromic behavior, exhibits distinct fluorescence responses depending on its molecular environment, particularly in lipid and protein-rich domains. In this study, we investigated the fluorescent behavior of NB in bovine muscle tissues using a combination of hyperspectral confocal fluorescence microscopy and spectral phasor analysis. Transverse cryosections of beef muscle with contrasting intramuscular fat content were stained with NB and hyperspectrally imaged. Pixel-wise spectral data were transformed into phasor space, thereby enabling model-free discrimination of distinct NB interaction states that were independent of fluorescence intensity. Well-defined phasor clusters corresponding to lipid-associated and protein-associated microenvironments were observed, along with intermediate spectral populations reflecting regions with mixed environments. A qualitative analysis was conducted using the center-of-mass distribution, revealing disparities between samples with contrasting tissue composition. These results suggest that spectral phasor analysis provides a framework to decipher the environmental sensitivity of solvatochromic fluorescent dyes such as NB in heterogeneous tissues, emphasizing its potential as a high-resolution analytical approach for probing microstructural organization in complex food and biological materials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Fluorescence microscopy",
+        "Intramuscular fat",
+        "Lipids",
+        "Oxazine dye",
+        "Proteins"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Eubiotic Gut Microbiota-Driven Colitis Resistance Recapitulates the Short-Chain Fatty Acid-Treg Axis of Human Ulcerative Colitis.",
+      "journal": "Gastro hep advances",
+      "date": "2027",
+      "abstract": "BACKGROUND AND AIMS: Inflammatory bowel disease is a chronic, refractory inflammatory disorder. In ulcerative colitis (UC), reduced short-chain fatty acid (SCFA) production and diminished colonic regulatory T (Treg) cells are thought to contribute to pathogenesis, with aberrant gut microbiota acting upstream. However, most animal models rely on comparisons between mouse strains of differing genetic backgrounds, making it difficult to recapitulate the protective effects of a eubiotic microbiota together with their downstream effectors, such as SCFAs and Treg cells, in a tractable system. We previously showed that dextran sulfate sodium (DSS)-induced colitis susceptibility differs markedly among genetically similar Balb/c substrains from different suppliers, mainly due to differences in the gut microbiota. Here, we examined whether this model recapitulates the relationship between SCFAs and colonic T cell responses reported in human UC. METHODS: Colonic T cells were analyzed by flow cytometry, and SCFA levels were quantified by gas chromatography&#x2012;mass spectrometry in substrains with differential susceptibility to DSS-induced colitis. To assess the contribution of the gut microbiota to these phenotypes, cohousing experiments were performed to normalize microbiota between the substrains. RESULTS: After DSS challenge, colonic Treg populations expanded in both groups, but the expansion was significantly greater in colitis-resistant SLC mice than in susceptible Charles River mice. All 3 major SCFAs (acetate, butyrate, propionate) declined with colitis in susceptible mice, but cohousing that disrupted the resistant microbiota selectively lowered acetate, in parallel with reduced colonic Treg cells and loss of resistance. Thus, a eubiotic microbiota is associated with colitis resistance through a microbiota-dependent acetate-Treg relationship. CONCLUSION: This model recapitulates a microbiota-dependent acetate-Treg phenotype linked to human UC pathology and provides a",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Inflammatory Bowel Disease",
+        "Regulatory T Cells",
+        "Short-Chain Fatty Acids",
+        "Ulcerative Colitis"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Hepatic stellate cell deletion of RECK exacerbates Western diet feeding-induced MASH in mice.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "date": "2027 Jan",
+      "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is the leading cause of chronic liver disease in the United States, with prevalence continuing to rise alongside obesity, metabolic dysfunction, and type 2 diabetes. Effective therapies to prevent or reverse disease progression remain limited. Reversion-inducing cysteine-rich protein with Kazal motifs (RECK), an extracellular matrix regulator, has emerged as a key modulator of hepatic inflammation and fibrosis. We previously demonstrated that hepatocyte-specific RECK overexpression protects against Western diet (WD)-induced liver injury, whereas loss of hepatocyte-specific RECK exacerbates disease. Although RECK is highly expressed in hepatic stellate cells (HSCs), the predominant cell type driving fibrosis, the role of HSC-specific RECK in metabolic dysfunction-associated steatotic liver disease (MASLD) progression remains undefined. To address this, we generated a novel HSC-specificknockout mouse model and complemented these studies with adenoviral RECK overexpression in primary murine HSCs to determine therapeutic efficacy. The Cre-lox-mediated Reck deletion in HSCs exacerbated WD-induced histological and molecular markers of inflammation and fibrosis and enhanced epidermal growth factor receptor (EGFR) signaling. In contrast, RECK overexpression in primary HSCs attenuated HSC activation and reduced markers of fibrosis. Collectively, these findings identify a previously unrecognized, cell type-specific role for RECK in HSCs and support RECK induction as a promising therapeutic strategy to limit MASLD progression.Hepatic stellate cells (HSCs) are central contributors of fibrosis in metabolic dysfunction-associated steatotic liver disease (MASLD), yet the mechanistic insights remain unknown. This study identifies reversion-inducing cysteine-rich protein with Kazal motifs (RECK) as a previously unknown, cell type-specific regulator in HSCs that limits inflammation, fibrosis, and epidermal growth factor",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "epidermal growth factor receptor",
+        "hepatic stellate cells",
+        "liver",
+        "metabolic dysfunction-associated steatotic liver disease",
+        "reversion-inducing cysteine-rich protein with Kazal motifs"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "DCAF7 safeguards hematopoietic stem cell function by restricting RAC2 hyperactivation.",
+      "journal": "Clinical science (London, England : 1979)",
+      "date": "2027 Jan 13",
+      "abstract": "Hematopoietic stem cells (HSCs) sustain lifelong blood production through tightly regulated self-renewal, quiescence, and differentiation. Disruption of these processes contributes to hematopoietic failure, clonal expansion, and malignant transformation, underscoring the importance of defining molecular pathways that maintain HSC function. Here, we identify DCAF7 as a critical regulator of HSC homeostasis. DCAF7 was relatively enriched in hematopoietic stem and progenitor cell populations, and hematopoietic conditional deletion of Dcaf7 in mice resulted in peripheral cytopenias, myeloid bias, and expansion of phenotypically defined HSCs. Despite their numerical increase, Dcaf7-/- HSCs displayed loss of quiescence, increased apoptosis, and impaired long-term repopulating capacity. Dcaf7 deficiency was also associated with multiple HSC aging-associated features. At the molecular level, DCAF7 interacted with RAC2, and Dcaf7 deletion increased RAC2-GTP levels without altering total RAC2 abundance. DCAF7 also promoted predominantly K63-linked RAC2 polyubiquitination. Partial Rac2 knockdown improved the long-term hematopoietic repopulating capacity of Dcaf7-deficient cells. Collectively, our findings identify DCAF7 as an important regulator of HSC homeostasis and support excessive RAC2 activity as a contributor to the hematopoietic dysfunction caused by DCAF7 loss.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "DCAF7",
+        "Hematopoietic homeostasis",
+        "Hematopoietic stem cells",
+        "RAC2 signaling"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Eupalinolide B induces ferroptosis in activated HSCs to attenuate hepatic fibrosis via targeting peroxiredoxin 1.",
+      "journal": "International journal of biological sciences",
+      "date": "2027",
+      "abstract": "Peroxiredoxin 1 (PRDX1), a pivotal member of the PRDX family, primarily scavenges hydrogen peroxide (H&#x2082;O&#x2082;). Effective inhibition of its expression or catalytic activity confers therapeutic effects in diseases including liver fibrosis and tumors. However, only a small subset of PRDX1 inhibitors has been reported so far, particularly covalent inhibitors targeting PRDX1. Herein, we report for the first time that Eupalinolide B (EuB) exerts anti-fibrotic effects by enhancing reactive oxygen species (ROS) production and triggering ferroptosis in activated hepatic stellate cells (HSCs). Chemical proteomics revealed that EuB covalently binds to PRDX1the &#x3b1;, &#x3b2;-unsaturated ketone moiety and inactivate its enzymatic activity. Furthermore, EuB promoted the accumulation of ROS and Fe&#xb2;&#x207a;, reduced glutathione (GSH) levels, and downregulated glutathione peroxidase 4 (GPX4) expression. Additionally, site-directed mutagenesis confirmed that mutation of cysteine residues abrogated the binding of EuB to PRDX1, while LC-MS/MS analysis further verified the covalent binding of EuB to PRDX1 at Cys83. Notably, EuB-mediated ferroptosis and PRDX1 activity inhibition were effectively reversed by PRDX1 overexpression. Collectively, this study identifies EuB as a novel inhibitor of PRDX1, highlighting its great potential for the development of PRDX1-targeted anti-hepatic fibrosis agents.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Eupalinolide B",
+        "chemical proteomics",
+        "ferroptosis",
+        "hepatic fibrosis",
+        "peroxiredoxin 1"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Hepatic angiokine IFI16/IFI202 couples endothelial senescence and stellate cell activation to drive liver fibrosis.",
+      "journal": "International journal of biological sciences",
+      "date": "2027",
+      "abstract": "Liver fibrosis, a hallmark of chronic liver injury, is primarily driven by the activation of hepatic stellate cells (HSCs), while liver sinusoidal endothelial cells (LSECs) serve as upstream regulators through secretion of signaling molecules. Here, we investigated the role of interferon-&#x3b3;-inducible protein 16 (IFI16) and its murine homolog IFI202 as an angiokine secreted by LSECs and a mediator of LSEC-HSC crosstalk during fibrogenesis. We observed progressive upregulation of IFI16 in both hepatic tissues and serum across advancing stages of fibrosis, as revealed by integrated analysis of bulk and single-nucleus RNA sequencing datasets together with human specimens. IFI202 expression and secretion were markedly increased in LSECs in murine models of liver fibrosis induced by CDAA-HFD, DDC diet, and CCl&#x2084;, and its release was dependent on gasdermin D-mediated mechanisms. Extracellular IFI202 enhanced HSC activation and promoted LSEC senescence both in monoculture and in multicellular liver spheroids. Genetic and pharmacologic inhibition of IFI202, via AAV-mediated knockdown or neutralizing antibodies, disrupted LSEC-HSC crosstalk and attenuated liver fibrosis. Collectively, IFI16/IFI202 represents a previously unrecognized LSEC-derived angiokine that drives hepatic fibrogenesis and may serve as both a therapeutic target and a circulating biomarker for fibrotic liver diseases.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "IFI16/IFI202",
+        "MASH",
+        "cellular senescence",
+        "hepatic stellate cells",
+        "liver fibrosis",
+        "liver sinusoidal endothelial cells"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "An RGD-Dependent ROBO1-Integrin &#x3b1;v&#x3b2;1 Axis Promotes Liver Fibrosis in Metabolic Dysfunction-Associated Steatohepatitis.",
+      "journal": "International journal of biological sciences",
+      "date": "2027",
+      "abstract": "BACKGROUND: Roundabout (ROBO)1 belongs to the immunoglobulin (Ig) superfamily of cell adhesion molecules and has emerging roles in liver fibrosis. This study aimed to dissect profibrotic signaling mediated by ROBO1 during metabolic dysfunction-associated steatohepatitis (MASH). METHODS: ROBO1 expression was examined using livers of MASH patients and animals that were fed a choline-deficient, high-fat, L-amino acid-defined high fat diet (CDAHFD). Hepatic stellate cells (HSCs)-specificfunction was analyzed using knockouts (KO) in which exon 3 was deleted viaCre in floxed homozygotes. Soluble N-terminal ectodomain carrying an RGD (arginine-glycine-aspartic acid) motif (ROBO1N:Fc) or an RGA (arginine-glycine-alanine) mutant in Fc chimera (mutant:Fc) was ectopically expressed in recombinant adeno-associated virus serotype 8 (AAV8), and their antifibrotic activities were comparedand. RESULTS: ROBO1 and its ligand Slit guidance ligand 2 (SLIT2) were induced in advanced MASH of clinical samples and CDAHFD-fed mouse livers, while its HSC-specific deletion attenuated the MASH-fibrosis after 12-week CDAHFD feeding. Mechanistically, ROBO1 contained an RGD motif within its Ig3 domain that mediates high-affinity binding to integrin &#x3b1;v&#x3b2;1. Concurrent engagement of ROBO1 and &#x3b1;v&#x3b2;1 via stimulation by their ligands SLIT2 and connective tissue growth factor (CTGF) caused phosphorylation of phosphatidylinositol 3-kinase (PI3K), protein kinase B (AKT), and &#x3b2;-Catenin. Mutation of the RGD motif to RGA disrupted the ROBO1/&#x3b1;v&#x3b2;1 binding and reduced activation of the PI3K/AKT/&#x3b2;-Catenin signaling in HSC and CDAHFD-fed livers. Additionally, the ROBO1N:Fc chimera significantly downregulated fibrosis-related genes, reduced HSC activation, and attenuated collagen deposition, whereas the RGA mutant lost these antagonistic effects on MASH-associated fibrosis. CONCLUSIONS: ROBO1 binds to integrin &#x3b1;v&#x3b2;1 via a novel RGD motif critical for HSC act",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "CTGF/integrin &#x3b1;v&#x3b2;1",
+        "MASH",
+        "SLIT2/ROBO1 pathway",
+        "hepatic stellate cells",
+        "liver fibrosis"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Hansen solubility parameter-guided solvent extraction coupled with headspace GC-MS for determination of dichloromethane in nail polish removers.",
+      "journal": "Analytica chimica acta",
+      "date": "2027 Jan 8",
+      "abstract": "BACKGROUND: Dichloromethane (DCM) is prohibited as a cosmetic ingredient but has been detected in commercial nail polish removers. Its volatility and the solvent-rich composition of these products complicate reliable quantification. This study developed and validated an ultrasound-assisted extraction procedure guided by Hansen solubility parameters (HSPs) and coupled with headspace gas chromatography-mass spectrometry (HS-GC-MS) for DCM determination. RESULTS: HSP calculations identified hexane/methanol (62:38, v/v) as the binary solvent system with the lowest calculated Hansen distance to DCM. Although ethyl acetate had the smallest Hansen distance to DCM among the individual solvents, it was excluded because it is commonly present in nail polish removers and could increase matrix co-extraction. Experimental screening showed that hexane/methanol (6:4, v/v) gave 94.6% recovery, exceeding ethyl acetate (85.2%) and the individual solvents. A Box-Behnken design optimized the solvent ratio, extraction temperature, and time. The quadratic model was significant (p&#x202f;<&#x202f;0.0001; R&#x202f;=&#x202f;0.9956), yielding practical conditions of hexane/methanol (6:4, v/v), 25&#x202f;&#xb0;C, and 10&#x202f;min. Calibration was linear over 0.05-2.00&#x202f;&#x3bc;g/mL (R&#x202f;=&#x202f;0.9999), with sample-based limits of detection and quantification of 0.085 and 0.25&#x202f;&#x3bc;g/g, respectively. Matrix effects ranged from -8.4% to 13.6%, recoveries were 94.0-102.4%, and repeatability relative standard deviations (RSDs) were 3.1-6.7%. DCM was detected in six of 30 commercial products (20.0%), at 32.4-49.6&#x202f;mg/g. SIGNIFICANCE: The combined strategy demonstrates the value of integrating theoretical solvent prioritization, experimental verification, and response-surface optimization for quantitative DCM monitoring in solvent-rich nail polish removers.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Binary solvent system",
+        "Box&#x2013;Behnken design",
+        "Cosmetic safety monitoring",
+        "Solvent-rich cosmetics",
+        "Ultrasound-assisted extraction"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Incomplete myeloid correction underlies IL-1-sensitive late inflammation after gene therapy for Wiskott-Aldrich syndrome.",
+      "journal": "Blood advances",
+      "date": "2027 Jan 12",
+      "abstract": "Lentiviral hematopoietic stem cell (HSC) gene therapy (GT) provides durable clinical benefit in Wiskott-Aldrich syndrome. Here, we describe delayed inflammatory manifestations that occurred 8 to 10 years after GT in 3 patients, despite stable engraftment of gene-corrected HSCs and sustained clinical improvement. Longitudinal analyses revealed marked disparities in lineage-specific correction, with substantially lower vector marking in monocytes and granulocytes than in lymphoid compartments. Inflammatory flares, characterized by vasculitis-like lesions and arthralgia predominantly affecting the lower extremities, were associated with elevated circulating levels of interleukin-18 (IL-18), tumor necrosis factor &#x3b1;, interferon alfa2, and CCL2. Monocyte phenotyping demonstrated persistent myeloid dysregulation, whereas elevated CCL2 suggested recruitment of inflammatory monocyte/macrophage populations. These findings support a model in which incomplete myeloid correction creates a permissive state for IL-1-sensitive inflammation. Consistent with this model, IL-1&#x3b2; blockade induced rapid and sustained clinical improvement, normalized CCL2 levels, and partially restored anti-inflammatory myeloid features.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": []
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Heat shock proteins in Parkinson's disease: A dynamic continuum from neuroprotection to pathology.",
+      "journal": "Ageing research reviews",
+      "date": "2027 Jan",
+      "abstract": "Parkinson's disease (PD), the second most common neurodegenerative disorder, is pathologically defined by the progressive loss of dopaminergic neurons in the substantia nigra pars compacta (SNc) and the abnormal aggregation of &#x3b1;-synuclein (&#x3b1;-syn) into Lewy bodies, which spread from the nigrostriatal system to the olfactory bulb, lower brainstem, limbic regions, and ultimately the cerebral cortex. Heat shock proteins (HSPs) are a group of essential molecular chaperones maintaining proteostasis in this disease. However, their roles are far more complicated than previous researchers considered. This is not a simple dichotomy. We argue that HSPs are neither intrinsically protective nor pathogenic; instead, they exist on a dynamic continuum shaped by disease stage, ATP supply, and the integrity of the co-chaperone network. We propose that HSPs' functional shifts in PD may be stage-dependent: HSC70/HSP70-mediated compensatory clearance predominates in early phases, clearing misfolded/aggregated &#x3b1;-synuclein by inhibiting aggregation and promoting degradation to maintain protein homeostasis. In later stages of the disease, PD pathology leads to ATP depletion and co-chaperone network imbalance, shifting HSPs' function toward HSP90-driven pathogenic mechanisms. This framework moves HSPs from a binary classification to a dynamic, stage-sensitive model, with direct implications for trial design and therapeutic timing. However, a systematic overview dynamic role for HSPs remains lacking. Here, we synthesize evidence on both the protective and pathogenic roles of HSPs in PD, providing proposed ideas for a theoretical foundation for developing rational, HSP-targeted therapies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Disease staging",
+        "Dynamic dual role",
+        "Heat shock proteins",
+        "Molecular chaperones",
+        "Parkinson&#x2018;s disease",
+        "Therapeutic strategies",
+        "&#x3b1;-synuclein"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Loss of atypical chemokine receptor GPR182 drives MASLD-like liver fibrosis with neutrophilic infiltration and CXCL10 accumulation.",
+      "journal": "Biochemical and biophysical research communications",
+      "date": "2026 Dec 31",
+      "abstract": "Liver sinusoidal endothelial cells (LSECs) line the hepatic sinus of the liver and control organ function, immune cell infiltration, and liver fibrosis. We have demonstrated that the deletion of Gata4 and Maf in LSECs leads to endothelial dysfunction, which subsequently results in liver fibrosis. GPR182 is an atypical chemokine receptor that is strongly expressed in sinusoidal endothelial cells and whose expression is reduced in liver fibrosis and hepatocellular carcinoma. However, the functional role of GPR182 in LSEC homeostasis and liver fibrogenesis remains unclear. We used a global constitutive Gpr182 knockout mouse (designated Gpr182-KO) and analyzed livers histologically, as well as by immunofluorescent staining and qPCR. Mice were fed a choline-deficient, l-amino acid-defined (CDAA) diet to study metabolic dysfunction-associated steatohepatitis (MASH) in Gpr182-KO mice. Hepatic infiltration of immune cells was analyzed using flow cytometry. Picrosirius red staining revealed a perisinusoidal liver fibrosis in Gpr182-KO mice. Hepatic stellate cell (HSC) markers COL1A1 and COL3A1 as well as Desmin and PDGFRB were significantly increased, while &#x3b1;SMA was unchanged, which is consistent with an increase in capillary-pericyte-like HSCs. The expression levels of LSEC markers LYVE-1 and STAB2 were significantly decreased, whereas continuous endothelial cell marker CD146 was significantly upregulated in Gpr182-KO mice. Diet-induced MASH aggravated GPR182-associated liver fibrosis. Gpr182-KO livers exhibited increased levels of the profibrotic chemokine CXCL10, indicating reduced GPR182-scavenging activity. An increased neutrophilic immune cell infiltration was observed in GPR182-KO livers. Our findings suggest that GPR182 controls the homeostasis of the hepatic niche and prevents liver fibrosis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Capillarization",
+        "Chemokines",
+        "Hepatic stellate cells",
+        "Immune cells",
+        "Liver fibrosis",
+        "MASH",
+        "Scavenging"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Foetal sex is a key determinant of pathogen-specific innate immune responses in amniotic fluid-derived cells.",
+      "journal": "Life sciences",
+      "date": "2027 Jan 15",
+      "abstract": "AIM: Foetal sex is increasingly recognized as a critical biological variable influencing immune development and susceptibility to intrauterine stressors, including infection. However, the mechanisms by which foetal sex modulates innate immune responses at the maternal-foetal interface remain poorly understood. METHODS: We investigated sex-dependent innate immune responses in human amniotic fluid-derived cells (AFCs) using an in vitro model of infection with two preterm birth-related pathogens, Streptococcus agalactiae (GBS) and Escherichia coli. We evaluated gene and protein expression of key pro-inflammatory cytokines (IL-1&#x3b2;, IL-6, IL-8, TNF-&#x3b1;), Toll-like receptors (TLR2 and TLR4), and selected microRNAs (miRNAs), involved both in pro-inflammatory signalling pathways and negative regulators of inflammation. KEY FINDINGS: GBS infection induced a selective inflammatory response characterized by increased TNF-&#x3b1; production and TLR2 protein expression, with stronger responses observed in male AFCs. In contrast, female AFCs exhibited enhanced expression of regulatory miRNAs, including miR-29 family members, associated with reduced TNF-&#x3b1; levels. E. coli infection had a limited functional impact on the inflammatory parameters in our experimental conditions. Although it induced transcriptional activation of inflammatory genes, no significant changes were observed at the protein level. In female cells, E. coli infection was associated with increased expression of miR-146a-5p and miR-19a-3p, along with a reduction in miR-18a-5p. SIGNIFICANCE: Foetal sex is a key determinant of pathogen-specific innate immune responses in AFCs. This sex-dependent immune modulation may contribute to differential susceptibility to inflammation-driven pregnancy complications and highlights the importance of incorporating foetal sex as a biological variable in studies of intrauterine infection.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Escherichia coli",
+        "Immune response",
+        "Prenatal life",
+        "Sex differences",
+        "Streptococcus agalactiae",
+        "miRNAs"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Discovery of DNMT1-targeting molecular glue degraders with potent antifibrotic efficacy against liver fibrosis.",
+      "journal": "European journal of medicinal chemistry",
+      "date": "2027 Jan 15",
+      "abstract": "Liver fibrosis, a progressive pathological disorder driven by persistent hepatic stellate cells (HSCs) activation and excessive extracellular matrix (ECM) accumulation, represents a pivotal driver of chronic liver disease progression. However, clinically effective and targeted antifibrotic therapeutic options remain scarce. DNMT1, a key maintenance DNA methyltransferase, is a critical regulator of liver fibrogenesis. Beyond its canonical catalytic DNA methylation activity, DNMT1 modulates fibrotic gene expression through multiple non-catalytic mechanisms, rendering DNMT1 targeted degradation a promising and tractable therapeutic strategy for liver fibrosis. Here, we identified and characterized C39, a novel dicyanopyridine-based DNMT1-targeting molecular glue degrader developed via structure-guided optimization. C39 exhibited potent and rapid DNMT1 degradation activity in LX-2&#x202f;cells, with a DCof 0.077&#x202f;&#x3bc;M, tof 6.33&#x202f;h, and Dmax of 71.90%. In TGF-&#x3b2;1-activated LX-2 fibrotic models, C39 robustly suppressed HSCs activation and ECM accumulation by markedly downregulating the expression of key fibrotic markers, including &#x3b1;-SMA, fibronectin, and collagen I. In a CCl-induced mouse liver fibrosis model, C39 treatment significantly ameliorated liver injury, reduced collagen deposition and fibrosis scores, and suppressed hepatic &#x3b1;-SMA expression. Furthermore, C39 remarkably reduced the infiltration of profibrotic M2-like macrophages and myeloid-derived suppressor cells (MDSCs) in fibrotic liver tissues. Pharmacokinetic analysis verified that C39 possesses an intraperitoneal bioavailability of 34.87%, and did not show obvious toxicity in vivo. Collectively, this study demonstrates that C39 is a potent molecular glue degrader for DNMT1, which degrades DNMT1 through a UHRF1-dependent proteasomal mechanism, providing solid preclinical evidence supporting DNMT1-targeted proteolytic degradation as a viable therapeutic paradigm for liver fib",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "DNMT1",
+        "Hepatic stellate cells",
+        "Liver fibrosis",
+        "Molecular glue degraders",
+        "Protein degradation"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Heat shock proteins in DNA damage response and repair: A graphical review.",
+      "journal": "Cellular signalling",
+      "date": "2027 Feb",
+      "abstract": "Heat shock proteins (HSPs) are molecular chaperones primarily recognised for maintaining proteostasis, but increasing evidence indicates that they also regulate cellular responses to DNA damage. HSPs influence DNA damage sensing, checkpoint signalling, repair complex assembly, DNA repair, and damage tolerance through mechanisms that largely reflect chaperone-dependent regulation of client stability, assembly and localisation. This graphical review summarises experimental evidence linking HSP27, HSP40, HSP60, HSP70, HSP90, and HSP110 to major genome maintenance pathways, including homologous recombination, non-homologous end joining, mismatch repair, base excision repair, nucleotide excision repair, and translesion DNA synthesis. We examine how individual HSPs affect the stability, subcellular localisation, assembly, and activity of DNA repair and checkpoint proteins, while highlighting differences in the strength and type of supporting evidence. We also propose a conceptual \"chaperone-to-repair shift\", in which genotoxic stress may alter the relative engagement of HSP networks with DNA damage response (DDR) proteins. This proposed framework provides a testable perspective on the relationship between proteostasis and genome maintenance, without implying a universal switch from one function to the other.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "DNA damage response",
+        "DNA repair",
+        "Genome stability",
+        "Heat shock proteins",
+        "Molecular chaperones"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Inhibition of p38&#x3b3; attenuates liver fibrosis progression by alleviating metabolic reprogramming.",
+      "journal": "Metabolism: clinical and experimental",
+      "date": "2027 Jan",
+      "abstract": "Liver fibrosis, a consequence of chronic liver disease, commonly advances to cirrhosis and HCC without intervention. P38&#x3b3;, a member of the four p38 mitogen-activated protein kinases (p38 MAPKs) isoforms, was involved in inflammation across several diseases, yet its impact on the activation of hepatic stellate cells (HSCs) during liver fibrosis remains elusive. Here, we demonstrated that the expression of p38&#x3b3; was notably higher in fibrotic livers of humans and mice as well as activated LX-2 cells. P38&#x3b3; knockout could significantly decrease the severity of liver fibrosis, as demonstrated by the attenuated proportion of activated HSCs in the liver and epithelial-mesenchymal transformation and immune cell infiltration. Knockdown of p38&#x3b3; could block proliferation and phenotypic transformation of activated HSCs in TGF-&#x3b2;1-induced LX-2 cells. Interestingly, knockdown of p38&#x3b3; could reduce glycolytic flux and TCA cycle, accumulation of glycolytic intermediates and PPP metabolites and enhanced PPP cycling. However, metabolomic analysis results showed that the levels of metabolites were decreased in cultured LX-2 cells after lentivirus-p38&#x3b3; treatment. Mechanistically, p38&#x3b3; bound directly to the pyruvate kinase M2 (PKM2) through its kinase domain, and facilitated the phosphorylation and nuclear movement of PKM2, along with suppressed PKM2 ubiquitination to enhance PKM2-mediated glycolysis, resulting in intracellular lactate accumulation. Elevated lactate levels enhance histone lactylation marks, thereby promoting HSCs phenotypic transformation. Activating PKM2 pharmacologically with DASA-58 partially reversed the glycolysis and activation of HSCs mediated by p38&#x3b3;. In the absence of available p38&#x3b3; inhibitors, we conducted high-throughput virtual screening and discovered Crocin I as a new p38&#x3b3; inhibitor. Therapeutic administration of Crocin I improved liver fibrosis pathologies in mice with optimal safety. An explo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Glycolysis",
+        "HSCs",
+        "Liver fibrosis",
+        "PKM2",
+        "p38&#x3b3;"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": {
+        "sup": "high",
+        "#text": "FSTL1hepatic stellate cells secrete CCL3 to activate the PI3K/AKT/mTOR pathway, initiating anoikis resistance and promoting hepatocellular carcinoma progression."
+      },
+      "journal": "Biochimica et biophysica acta. Molecular basis of disease",
+      "date": "2027 Feb",
+      "abstract": "Hepatocellular carcinoma (HCC) ranks among the most prevalent malignant tumors globally. Approximately 90% of HCC cases arise in the context of liver fibrosis, with hepatic stellate cells (HSCs) playing a pivotal role in the fibrogenic process. Follistatin-like protein 1 (FSTL1) is a secreted protein of interest in this study, which examines its impact on liver cancer cells and further elucidates its role in HCC by activating the PI3K/AKT/mTOR pathway to induce anoikis resistance. The findings indicate that FSTL1 is predominantly localized in HSCs within HCC tissues and exhibits upregulated expression compared to cirrhotic tissues. Experimental manipulation of FSTL1 expression, through stable overexpression or knockdown, correspondingly enhanced or inhibited the proliferation and migration capabilities of HSCs in vitro. Furthermore, HSCs with high FSTL1 expression were observed to facilitate the migration, invasion, in vivo growth, and epithelial-mesenchymal transition (EMT) of HCC cells. In particular, HSCs with elevated levels of FSTL1 secrete CCL3, which interacts with the CCR5 receptor on the surface of HCC cells, thereby activating the PI3K/AKT/mTOR signaling pathway. This pathway activation inhibits anoikis in HCC cells, facilitating their migration, invasion, and growth in vivo. In a nude mouse model, HSCs with high FSTL1 expression significantly enhanced the growth of subcutaneous tumors derived from HCC cells. This was demonstrated by an increased Ki-67 positive index, elevated levels of CCL3 and CCR5 expression, increased Bcl-2 expression, and decreased Caspase-3 expression. In summary, HSCs with high FSTL1 expression inhibit anoikis in HCC cells through the CCL3-CCR5-PI3K/AKT/mTOR axis, thereby promoting tumor progression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Anoikis resistance",
+        "FSTL1",
+        "Hepatic stellate cells",
+        "Hepatocellular carcinoma",
+        "Liver fibrosis"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Sorcin phase separation restrains p53 translation via stress granules to prevent hepatic stellate cell senescence in liver fibrosis.",
+      "journal": "Free radical biology & medicine",
+      "date": "2027 Jan",
+      "abstract": "Liver fibrosis (LF) is a dynamic process characterized by excessive extracellular matrix (ECM) deposition driven by hepatic stellate cell (HSC) activation. Inducing senescence in activated HSCs can limit fibrosis. The p53-p21 signaling axis is a key regulator of cellular senescence, however, how p53 activity is precisely controlled remains undefined. Liquid-liquid phase separation (LLPS) has emerged as an important stress-adaptive regulatory mechanism, driving the formation of stress granules (SGs) that regulate mRNA fate. Here, integrative analyses of human and murine datasets revealed that Sorcin expression is upregulated during fibrosis progression. Functional studies showed that Sorcin suppresses HSC senescence, as evidenced by reduced senescence markers, decreased SA-&#x3b2;-Gal positivity, and enhanced proliferative capacity. Mechanistically, elevated intracellular calcium drives Sorcin-mediated LLPS, enabling cooperation with the RNA-binding protein TIAR to nucleate SGs-like condensates. RNA immunoprecipitation, polysome profiling, dual-luciferase assays and EMSA demonstrated that TIAR directly binds TP53 mRNA and represses its translation. Consequently, TP53 mRNA is sequestered within SG-like condensates, attenuating p53 signaling and delaying HSC senescence. In vivo, AAV-mediated Sorcin knockdown enhances HSC senescence and alleviates LF in a CCl-induced mouse model. This study reveals a phase separation-mediated translational control mechanism governing HSC senescence. By restraining senescence, Sorcin sustains fibrotic persistence, highlighting its potential as a therapeutic target for LF.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Cell senescence",
+        "Hepatic stellate cells",
+        "Liver fibrosis",
+        "Sorcin",
+        "TIAR",
+        "p53"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Serum peptides penetrate dense poly(ethylene glycol) coatings on nanoparticles and modulate serum protein adsorption.",
+      "journal": "Acta biomaterialia",
+      "date": "2027 Jan",
+      "abstract": "PEGylation is a commonly used strategy to extend the systemic circulation of nanomedicines and nanocarriers by reducing serum protein adsorption and thereby limiting rapid elimination. However, even densely PEGylated nanoparticles (NPs) can undergo substantial interactions with serum components, which may compromise their circulation and therapeutic performance. This study investigates the role of circulating human serum peptides (HSPs) in modulating protein association on densely PEGylated NPs. In vitro experiments with PEGylated gold nanoparticles (AuNPs) demonstrated that pre-association of HSPs can alter subsequent serum protein association, with the magnitude and direction of the effect depending on the PEG architecture. Molecular dynamics (MD) simulations revealed that, while the \"brush\" PEG chain obstructs direct association of human serum albumin with the AuNP surface, HSPs can access the dense PEG layers and interact directly with the AuNP surface. Under the simulated conditions, HSPs further accumulated and formed peptide clusters within the PEG layer, which provided a potential molecular basis for subsequent albumin association. Experimental studies with different PEG chain lengths and grafting densities further demonstrated that peptide-mediated modulation of protein association is dependent on the nanoparticle interfacial configuration. Moreover, peptide pre-association produced a time-dependent alteration in the circulating abundance of PEGylated AuNPs in vivo. Together, these findings suggest that serum peptides represent an underappreciated component of the nanoparticle interface that can remodel the local PEG-protein interaction environment and modulate protein association and nanoparticle fate in a context-dependent manner. STATEMENT OF SIGNIFICANCE: PEGylation is a cornerstone strategy for imparting stealth properties to nanomedicines, yet its frequent failure in vivo remains poorly explained. Here, we show that serum peptides can access nanoparti",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Human serum peptides",
+        "Peptide stack",
+        "Poly(ethylene glycol) coating",
+        "Protein corona"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Bcl11a preserves hematopoietic stem cell function in culture by restraining Ncf1-dependent ROS.",
+      "journal": "The Journal of experimental medicine",
+      "date": "2027 Jan 4",
+      "abstract": "Ex vivo expansion of hematopoietic stem cells (HSCs) is limited by culture-induced oxidative stress, yet the upstream transcriptional drivers remain poorly defined. Here, we show that the transcription factor Bcl11a is rapidly and persistently downregulated during HSC culture and that this decline drives functional deterioration. Bcl11a was both required and sufficient to maintain quiescence, clonogenic activity, and serially transplantable HSC function. Mechanistically, Bcl11a directly represses a Nox2 NADPH oxidase gene module, including Ncf1, encoding the p47phox organizer subunit; Ncf1 deletion reduced ROS and partially rescued the defects of Bcl11a-deficient HSCs. Rapamycin-but not the ROS scavenger N-acetylcysteine-restored Bcl11a expression, suppressed Ncf1 and ROS, and improved HSC function, identifying Bcl11a as a candidate effector linking mechanistic target of rapamycin complex 1 inhibition to redox control. This axis was conserved in human hematopoietic stem and progenitor cells, revealing a druggable transcriptional vulnerability of cultured HSCs and a framework for improving ex vivo-expanded grafts.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": []
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Hinokitiol alleviates liver fibrosis in rats: Plausible role of hepatic stellate cell activation and TGF-&#x3b2;/Smad2/3 axis.",
+      "journal": "European journal of pharmacology",
+      "date": "2027 Jan 10",
+      "abstract": "Liver fibrosis represents a progressive pathological condition with excessive extracellular matrix (ECM) deposition, primarily driven by hepatic stellate cells (HSCs) activation and sustained inflammatory and oxidative stress responses. Despite its clinical burden, effective antifibrotic therapies remain limited. Here, we investigated the therapeutic potential of hinokitiol (HKT), a natural tropolone derivative, in attenuating liver fibrosis using both in vitro and in vivo models. Human LX-2 HSCs were employed to assess the mechanistic effects of HKT under TGF-&#x3b2;-induced fibrogenic conditions. HKT treatment significantly suppressed myofibroblastic transdifferentiation, as evidenced by downregulation of &#x3b1;-SMA, N-cadherin, vimentin, and collagen I, and reduced HSC migration. Additionally, HKT attenuated reactive oxygen species generation via inhibition of NADPH oxidase 4 (NOX4) expression. In an experimental model of alcohol- and carbon tetrachloride (CCl4)-induced liver fibrosis, oral administration of HKT (2.5, 5, and 10&#x202f;mg/kg) significantly ameliorated hepatic injury, as indicated by reduced serum ALT and AST levels, improved liver morphology, and restored hepatic architecture. Histopathological and biochemical analyses revealed a pronounced reduction in collagen deposition, hydroxyproline content, and fibrotic bridging. Mechanistically, HKT suppressed the TGF-&#x3b2;/Smad2/3 cascade, thereby inhibiting HSCs activation and ECM accumulation. Furthermore, HKT reduced the expression of lysyl oxidase-like 2 (LOXL2) protein, which further impeded the stiffening of fibrous liver. In addition, HKT mitigated hepatic oxidative stress, while concurrently attenuating pro-inflammatory cytokines TNF-&#x3b1; and IL-1&#x3b2;. Taken together, our findings establish HKT as a potential candidate to limit fibrosis progression and hepatic tissue remodeling by impeding HSCs activation and the TGF-&#x3b2;/Smad2/3/LOXL2 cascade.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Alcohol- and CCl4-Induced liver fibrosis",
+        "HSCs activation",
+        "Hinokitiol",
+        "NADPH oxidase 4",
+        "TGF-&#x3b2;-Smad2/3-LOXL2 axis"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Ginsenoside Rh1 exerts hepatoprotective effects against liver fibrosis through induction of ferroptosis via SLC7A11 inhibition.",
+      "journal": "The international journal of biochemistry & cell biology",
+      "date": "2027 Jan",
+      "abstract": "Liver fibrosis is a critical pathological stage in the progression from chronic liver disease to cirrhosis, and the exploration of preventive agents derived from traditional Chinese medicine offers considerable potential. However, the precise role and molecular mechanism of ginsenoside Rh1 (Rh1) in liver fibrosis remain largely obscure. This study investigated the anti-fibrotic mechanism of Rh1, focusing on ferroptosis. In vitro, Rh1 dose-dependently suppressed the viability of activated hepatic stellate cells (HSCs) and concurrently induced key ferroptosis features. In vivo, Rh1 administration markedly attenuated carbon tetrachloride-induced liver fibrosis, improved histological architecture, and restored liver function. Mechanistically, transcriptomic analysis and molecular validation identified SLC7A11, a core regulator of ferroptosis, as a binding partner of Rh1. Rescue experiments confirmed that the pro-ferroptotic and anti-fibrotic effects of Rh1 were functionally dependent on SLC7A11 inhibition. In conclusion, our findings demonstrated that ginsenoside Rh1 alleviated liver fibrosis by targeting SLC7A11 to promote the ferroptosis in cultured HSCs, unveiling a novel pharmacological mechanism. This work provided a compelling preclinical rationale for developing Rh1 as a promising preventive agent against liver fibrosis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Ferroptosis",
+        "Ginsenoside Rh1",
+        "Liver fibrosis"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Imaging and Analyzing the Macrophages that Regulate Pathological Hematopoietic Clones in the Mouse Calvarial Bone Marrow.",
+      "journal": "Methods in molecular biology (Clifton, N.J.)",
+      "date": "2027",
+      "abstract": "The bone marrow microenvironment has been shown to regulate the progression of myeloid neoplasms. Given that bone remodeling is a dynamic process that releases bone particles as danger molecules into the bone marrow space, different stages of bone turnover across marrow cavities can impose spatial heterogeneity of inflammatory responses that impact both healthy and mutant hematopoietic stem cells (HSCs). Specifically, macrophages, serving as critical members in the HSC niche, can adopt either pro-inflammatory (M1) or anti-inflammatory (M2) phenotypes based on these local signals, which results in distinct surface receptor expression and cytokine secretion. Using intravital microscopy, a murine model of Tet2 deficiency (a prevalent mutation across the spectrum of myeloid disorders), and labeling strategies to track marrow macrophages, our recent work identified compartmentalized inflammatory landscapes in the bone marrow that differentially support expansion of mutant cells. In this chapter, we describe detailed protocols to track pathological clones with respect to marrow macrophage in live mouse calvaria, and protocols of image-guided bone button isolation to analyze pro-inflammatory cytokines from the marrow cavities of interest. These protocols can also be integrated with cell isolation for single-cell transcriptomic profiling or downstream functional assessments. The labeling strategies may be applied to image macrophages in other tissue types.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Tet2",
+        "Clonal hematopoiesis",
+        "Cytokine",
+        "Inflammation",
+        "Intravital imaging",
+        "Macrophages"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Artepillin C from Artemisia capillaris attenuates liver fibrosis by targeting NR3C2 and regulating the PPAR-&#x3b3;/Smad axis.",
+      "journal": "Journal of ethnopharmacology",
+      "date": "2027 Feb 10",
+      "abstract": "ETHNOPHARMACOLOGICAL RELEVANCE: Artemisia capillaris is a traditional Chinese medicinal herb and widely used for the treatment of jaundice, hepatitis, and other liver-related diseases. Contemporary pharmacological studies have revealed its hepatoprotective, anti-inflammatory, and anti-fibrotic activities. However, the bioactive constituents responsible for its anti-hepatic fibrotic effect remain poorly defined. Artepillin C (AC), one of the coumaric acid derivatives isolated from A. capillaris, has not yet been studied in liver fibrosis, and its mechanism of action is still unknown. AIM OF THE STUDY: This study aimed to evaluate the anti-hepatic fibrotic effects of AC in vitro and in vivo, and to elucidate its molecular target and underlying mechanism. MATERIALS AND METHODS: The anti-fibrotic activity of AC was assessed in transforming growth factor-&#x3b2;1 (TGF-&#x3b2;1)-induced hepatic stellate cell (HSC) activation models using LX-2 and JS-1&#x202f;cells, and validated in a carbon tetrachloride (CCl)-induced mouse model of liver fibrosis. The expression of extracellular matrix (ECM)-related markers were analyzed by Western blot, RT-qPCR, and immunofluorescence (IF). Transcriptomic analysis, target prediction and experimental screening were introduced to identify potential molecular targets of AC. The interaction between AC and target was validated by molecular docking and molecular dynamics (MD) simulation, which were supported by the cellular thermal shift assay (CETSA) and drug affinity responsive target stability (DARTS). Receptor agonist/antagonist treatment, and co-immunoprecipitation (Co-IP) were conducted to explore the anti-fibrotic mechanism of AC. RESULTS: AC markedly attenuated TGF-&#x3b2;1-induced activation of HSCs without apparent cytotoxicity and reduced the expression of ECM proteins, including fibronectin (FN) and collagen I. In CCl-induced mice, AC alleviated liver injury and reduced ECM deposition. Transcriptomic analysis combined with target ",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Artemisia capillaris",
+        "Artepillin C",
+        "Liver fibrosis",
+        "NR3C2",
+        "PPAR-&#x3b3;"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "miRNAs: Current and future diagnostic biomarkers in liver fibrosis.",
+      "journal": "Clinica chimica acta; international journal of clinical chemistry",
+      "date": "2027 Mar 15",
+      "abstract": "Liver fibrosis is an abnormal response of the liver to various pathogenic factors. It represents a critical stage in the progression from chronic liver disease to cirrhosis and liver cancer. Without timely diagnosis and intervention, liver fibrosis can significantly reduce patients' survival rates and quality of life. In liver fibrosis, microRNA (miRNA) plays a dual role in disease progression by regulating gene expression and signaling pathways. Some miRNAs have antifibrotic effects by inhibiting the TGF-&#x3b2;/Smad signaling pathway or blocking the activation of hepatic stellate cells (HSCs). In contrast, other miRNAs accelerate fibrosis by activating the HIF-1&#x3b1;/VEGF pathway or promoting abnormal extracellular matrix deposition. This two-way relationship establishes a basis for investigating miRNAs as potential diagnostic markers. This narrative review synthesizes evidence on various miRNAs associated with liver fibrosis and their molecular mechanisms. It also evaluates their potential applications in serological testing. Research shows that miRNAs, because of their high stability and specificity, are likely to overcome the limitations of traditional methods for diagnosing liver fibrosis. Furthermore, this article evaluates the strengths and weaknesses of popular miRNA detection methods, such as real-time quantitative PCR, microarrays, and next-generation sequencing (NGS), emphasizing that optimizing standardized processes and high-throughput technologies is essential for facilitating the clinical use of miRNAs. In summary, miRNAs are promising non-invasive diagnostic tools for the early diagnosis and personalized treatment of liver fibrosis. Nonetheless, additional research is essential to improve the technology and clinical validation of miRNA detection for its widespread use in clinical settings.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Diagnostic markers",
+        "Liver fibrosis",
+        "miRNA detection methods",
+        "miRNAs"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "High multisystem stress response is concordant with perceived arousal and predicts future depressive symptoms in the Tracking Adolescents' Individual Lives Survey.",
+      "journal": "Psychoneuroendocrinology",
+      "date": "2027 Jan",
+      "abstract": "Depressive disorders increase in prevalence during adolescence and profoundly impact psychosocial functioning and quality of life. Adverse childhood experiences (ACEs) and family history of depression may increase the risk for depressive disorders through altered physiological stress response. In a sample of 508 participants without prior depressive symptoms from the Tracking Adolescents' Individual Lives Survey (42% female, 58% male sex-assigned-at-birth; mean age = 16.05, SD = 0.56), we investigated longitudinal relationships between ACEs, family history, psychophysiological response to a standardized psychosocial stressor, and subsequent depressive symptoms. Latent profile analysis was used to identify stress response patterns across the hypothalamic-pituitary-adrenal axis, autonomic nervous system, and perceived arousal. With generalized linear mixed modelling, we tested whether associations between ACEs and family history, and future depression varied by group. We identified four stress response patterns: low response, autonomic-reciprocal response, autonomic-coactivated response, and HPA-dominant response. Perceived arousal was concordant with physiological stress, indicating that the Self-Assessment Manikin could provide a useful proxy of stress response when physiological assessment is not feasible. Adolescents with heightened HPA response and autonomic coactivation had significantly higher future depressive symptoms compared with adolescents with autonomic reciprocity, suggesting that higher environmental sensitivity and lack of response coordination may be vulnerability factors for depressive symptoms. However, associations between ACEs, family history, and future depressive symptoms did not vary across stress response profiles. Limitations include single-time-point assessment of dynamic stress response systems and low power to detect moderation effects. Future studies could employ repeatable paradigms to capture how stress response systems develop and imp",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Adolescence",
+        "Depression",
+        "Development",
+        "Internalizing",
+        "Stress",
+        "Stress response"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "A photocatalytic Anammox@LC-COF biohybrid overcomes oxidative stress defense for resilient nitrogen removal.",
+      "journal": "Bioresource technology",
+      "date": "2027 Jan",
+      "abstract": "Anaerobic ammonium oxidation (anammox) is central to low-carbon nitrogen removal, but its engineering application remains vulnerable to environmentally induced oxidative stress, whereby excessive reactive oxygen species (ROS) accumulation damages functional proteins and disrupts proteostasis. Here, we developed a low-crystallinity covalent organic framework-coupled anammox photocatalytic biohybrid, Anammox@LC-COF, to enhance oxidative stress defense and proteostasis through renewable photogenerated electron input. Results showed that Anammox@LC-COF exhibited broad tolerance to various engineering disturbances, including dissolved oxygen, low temperatures, pH fluctuations, and nitrite shocks. During 95&#xa0;days of prolonged oxidative stress, Anammox@LC-COF sustained a robust total nitrogen removal efficiency of approximately 85%, whereas conventional anammox declined to 50.10%. It also increased the live-cell fraction, electron transport system activity, and specific anammox activity by 1.93-fold, 4.52-fold, and 3.28-fold, respectively. Mechanistic analysis indicated that LC-COF-derived photogenerated electrons established a coordinated antioxidative mechanism coupling front-end ROS interception with back-end proteostasis restoration. Specifically, photogenerated electrons activated a latent superoxide reductase-bacterioferritin-mediated ROS-scavenging pathway in anammox bacteria. Together with the traditional SOD-CAT antioxidant system, this dual pathway resulted in a 73.14% lower intracellular ROS level and curtailed oxidative damage at its source. In addition, photogenerated electrons enhanced the ferredoxin/thioredoxin reductive network by 1.97-fold, promoting chaperone-assisted refolding and quality control-mediated damaged protein clearance. This supported the recovery of core anammox metabolism under oxidative stress, with predicted HDH- and HZS-encoding gene abundances increasing by 4.26- and 1.43-fold, respectively. Overall, this photocatalytic biohybrid pr",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Anammox",
+        "Covalent organic framework",
+        "Enhanced nitrogen removal",
+        "Material-microbe biohybrid",
+        "Oxidative stress",
+        "Photogenerated electrons"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Bistability of rhizosphere microbiomes shapes phosphorus partitioning in river networks under water diversion.",
+      "journal": "Water research",
+      "date": "2027 Jan 15",
+      "abstract": "Inter-basin water transfer projects are critical for mitigating water scarcity yet impose complex environmental disturbances, altering phosphorus (P) partitioning in recipient river networks. In these ecosystems, rhizosphere microbial communities (RMCs) act as biogeochemical engines regulating P partitioning among water, sediment, and biological phases. This regulatory capacity relies on structural and functional traits of RMC states. However, given their environmental sensitivity, RMCs are susceptible to water diversion disturbances. It remains unclear whether these disturbances drive state transitions and how these shifts reshape P partitioning. Here, we developed a stability landscape framework to characterize RMC states, identify their key environmental drivers, and examine effects on P partitioning in receiving river networks. Results revealed RMC bistability driven by the combination of the coefficient of variation of flow rate (CV_rate), turbidity, and temperature. One stable state maintained low water total P (WTP) and microbial biomass P (MBP), and high plant total P. This low-WTP state featured enrichment of Actinomycetota and Acidobacteriota, enhanced positive network cohesion, and abundant inorganic phosphorus solubilization genes (ppa, ppx). Conversely, the alternative state exhibited elevated WTP and MBP, enriching Cyanobacteriota and Bacteroidota, with simplified networks and enhanced organic phosphorus mineralization and transport genes (phoA, phnW, ugpAC, pstS). Furthermore, this stability landscape framework identified reference values for individual environmental drivers (temperature&#x202f;=&#x202f;11.93&#xb0;C, CV_rate&#x202f;=&#x202f;5.93, turbidity&#x202f;=&#x202f;21.92 NTU) to inform regulation favoring the low-WTP state. These findings provide a transferable quantitative framework, enabling water diversion operations to shift from reactive P pollution control toward proactive ecological regulation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Alternative microbiota states",
+        "Phosphorus-cycling genes",
+        "Regime shifts",
+        "Rhizosphere microbiome",
+        "Water diversion"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Interactive effect of childhood adversity and HPA-axis multilocus genetic variation on alexithymia in adolescents.",
+      "journal": "Journal of affective disorders",
+      "date": "2027 Jan 1",
+      "abstract": "BACKGROUND: Childhood adversity increases risk for affective symptoms, including alexithymia, a transdiagnostic emotion-processing difficulty common in adolescence. Hypothalamic-pituitary-adrenal (HPA) axis-related genetic variation may contribute to individual differences in sensitivity to adverse environments. This study examined whether an HPA-axis-related multilocus genetic profile score (MGPS) moderated the association between childhood adversity and adolescent alexithymia. METHODS: The present study addressed this issue in a sample of 460 adolescents (Mage&#xa0;=&#xa0;12.73, SD&#xa0;=&#xa0;0.72; 54.1% female) who completed the Childhood Trauma Questionnaire and the Toronto Alexithymia Scale. Saliva samples were collected for deoxyribonucleic acid (DNA) genotyping, and an HPA-axis-related multilocus genetic profile score (MGPS) was constructed from six candidate polymorphisms. Hierarchical regression and re-parameterized regression analyses were conducted. RESULTS: Childhood adversity was positively associated with alexithymia. HPA-axis MGPS moderated this association. Specifically, adolescents with high HPA-axis MGPS exhibited higher levels of alexithymia when exposed to high childhood adversity but lower levels when exposed to low childhood adversity, providing preliminary support for the differential susceptibility model. LIMITATIONS: The cross-sectional design precludes causal inference, and the findings require replication in longitudinal, clinically enriched, and more diverse samples. CONCLUSIONS: HPA-axis multilocus genetic variation may function as a biological sensitivity factor in the association between childhood adversity and adolescent alexithymia. These findings extend gene-environment interaction research to alexithymia and highlight individual differences in adolescents' emotional responses to adversity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Adolescents",
+        "Alexithymia",
+        "Childhood adversity",
+        "Gene-environment interaction",
+        "HPA-axis-related multilocus genetic profile score"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Environmental sensitivity and perceived social support in relation to adolescent eating disorder symptoms.",
+      "journal": "Journal of affective disorders",
+      "date": "2027 Jan 1",
+      "abstract": "Eating disorders (EDs) frequently emerge during adolescence and are influenced by both individual and contextual factors. Among these, perceived social support has generally been associated with better outcomes, although findings remain inconsistent and may depend on both the source of support and individual differences in responsiveness to environmental inputs. The present study examined the role of Environmental Sensitivity (ES) and perceived social support in adolescent ED symptoms, focusing on different sources of support and their potential interaction within a vantage sensitivity framework. A sample of 466 adolescents (51.61% female; M&#xa0;=&#xa0;14.80) completed self-report measures of ED symptoms, ES, and perceived social support. At a bivariate level, higher perceived support from family, teachers, friends, and peers was associated with lower ED symptoms. In covariate-adjusted models, only teachers' and family's support remained a significant predictor, while peer-related sources were no longer associated with ED symptoms. ES was consistently and positively associated with ED symptoms. Contrary to hypotheses, ES did not moderate the association between overall perceived social support and ED symptoms. Exploratory analyses suggested a sex-specific pattern, whereby the association between perceived social support and ED symptoms appeared to vary as a function of ES among males, but not females. These findings suggest that the association between social support and adolescent ED symptoms may depend on its source. Moreover, ES was consistently associated with ED symptoms. Exploratory analyses revealed that evidence for differential responsiveness to supportive contexts may vary by ES among males.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Adolescence",
+        "Eating disorders",
+        "Environmental sensitivity",
+        "Perceived social support"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Five-in-One NIR-II phototheranostic nanomedicine for glioblastoma multiforme: Unlocking bio-barriers and photothermal-ferroptotic amplification.",
+      "journal": "Biomaterials",
+      "date": "2027 Mar",
+      "abstract": "Glioblastoma multiforme (GBM) remains a formidable therapeutic challenge due to its aggressive behavior, complex biological barriers, and high recurrence rates. Near-infrared II (NIR-II) phototheranostic nanomedicine has emerged as a promising strategy, offering deeper tissue penetration and enhanced photothermal effects for GBM treatment. Herein, we demonstrate an effective molecular design strategy that leverages expanded free space within aggregates to boost non-radiative decay and improve photothermal conversion efficiency (PCE). Based on this approach, we create a nanomedicine using holo-transferrin (holo-Tf) to encapsulate optimized phototheranostic agents (NDA-18). This nanosystem achieves efficient blood-brain barrier (BBB) penetration via transferrin receptor (TfR)-mediated transcytosis and selective tumor accumulation. Upon 808&#x202f;nm laser irradiation, the nanomedicine enables precise photothermal therapy (PTT) while concurrently triggering ferroptosis. This ferroptosis process further enhances the PTT efficacy by suppressing heat shock proteins (HSPs), resulting in an enhanced synergistic antitumor effect. Remarkably, this one-step self-assembled nanomedicine integrates five critical functions: from BBB penetration and tumor targeting to dual-mode imaging and synergistic PTT-ferroptosis therapy. In conclusion, we have successfully developed an innovative nanoplatform that unites rational molecular design, bioengineering, and synergistic therapy for GBM treatment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Aggregation-induced emission (AIE)",
+        "Ferroptosis",
+        "Glioblastoma multiforme",
+        "NIR-II phototheranostics",
+        "PTT"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Universal single-copy genes and 16S rDNA present incongruent evolutionary histories in Vibrio.",
+      "journal": "Molecular phylogenetics and evolution",
+      "date": "2027 Jan",
+      "abstract": "A common technique for the study of the diversity and evolution of microbial communities is 16S rDNA sequencing. However, high sequence identity and variable copy number constrain the application of 16S rDNA in differentiation of closely related taxa and estimation of species relative abundance in environmental samples. A promising alternative is the use of universal single-copy genes as phylogenetic markers. We explore this alternative by analyzing a set of single-copy loci from the genus Vibrio, which comprises more than 100 species of substantial ecological and epidemiological relevance. The phylogenetic histories of these loci, of representative copies of 16S and 23S rDNA genes, and of a collection of partial 16S rDNA sequences were reconstructed using Bayesian inference. Taxon resolution was assessed according to consensus tree topology and clade credibility values. In addition, the congruence among posterior distributions of phylogenetic estimates of the different loci was calculated using Robinson-Foulds distances and visualized with non-metric multidimensional scaling. Phylogenetic analyses reveal that Vibrio single-copy loci produce highly resolved trees in comparison to those of 16S and 23S rDNA sequences. We also observe relatively high congruence among phylogenies of Vibrio single-copy loci while rDNA phylogenies diverge from these. The loci mfd and uvrC are highlighted for further research on Vibrio evolution and analysis of environmental samples. Moreover, possible sources of phylogenetic incongruence between Vibrio single-copy and rDNA loci include differential susceptibility to horizontal gene transfer, as potentially explained by the complexity hypothesis, or lack of phylogenetic information due to limited sequence variability in rDNA sequences.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Bacteria",
+        "Genome",
+        "MrBayes",
+        "Phylogenetic incongruence",
+        "Phylogeny",
+        "Synteny",
+        "Ultrametric"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Characterization of humoral immune response against the immunoglobulin-binding protein (BIP) of Giardia lamblia: A potential vaccine candidate.",
+      "journal": "Parasitology international",
+      "date": "2027 Apr",
+      "abstract": "Giardiasis is caused by the widespread intestinal parasite Giardia lamblia. The characterization of immunogenic proteins in G. lamblia has been investigated to identify potential vaccine targets, including members of the giardin family, variant-specific surface proteins (VSPs), cyst wall proteins (CWPs) and heat shock protein (HSP). The immunoglobulin-binding protein (BIP) is a HSP that has been described as immunogenic antigen; however, its role in this protozoan remains poorly characterized, particularly regarding its involvement in the humoral immune response activation, critical for parasite clearance. In this study, we evaluated the capacity of BIP to promote an antibody-mediated response through oral administration in mice. Additionally, we identified B-cell epitopes by integrated experimental and immunoinformatic approach. In mice, oral administration of BIP alone, without adjuvants, induced a specific humoral immune response at both systemic and mucosal levels, as well as, during Giardia infection, demonstrating its ability to disrupt the tolerogenic environment of the gut. Immunogenic regions of BIP were identified. A fragment around 7&#xa0;kDa was recognized by specific-BIP polyclonal and monoclonal antibodies. This fragment contains two potential linear epitopes (the amino acids 64-132 and 176-190 of BIP protein) that are conserved in HSPs of other pathogens. Furthermore, in silico analyses identified additional B-cell epitopes distributed throughout the BIP sequence, reinforcing its antigenic potential. These findings support the ability of BIP to induce an efficient humoral immune response via the oral route, a key feature in infections such as giardiasis, thereby highlighting its potential as a target for vaccine development against Giardia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Antibodies",
+        "B-cell epitopes",
+        "Giardia lamblia",
+        "Immunogenicity",
+        "Immunoglobulin-binding protein",
+        "Vaccine"
+      ]
+    },
+    {
+      "pmid": "[object Object]",
+      "title": "Pathophysiological role of platelet-derived growth factors in chronic liver disease.",
+      "journal": "The Korean journal of physiology & pharmacology : official journal of the Korean Physiological Society and the Korean Society of Pharmacology",
+      "date": "2027 Jan 1",
+      "abstract": "Platelet-derived growth factor (PDGF) and its receptor (PDGFR) signaling serves as a central driver of hepatic stellate cell (HSC) activation and extracellular matrix deposition in chronic liver diseases. Upon ligand binding, PDGFR undergoes dimerization and autophosphorylation, initiating key intracellular signaling pathways including PI3K/Akt, MEK/ERK,and JAK/STAT. Although these pathways represent major therapeutic targets, the clinical translation of non-selective PDGF inhibitors, such as tyrosine kinase inhibitors, has been hindered by off-target toxicity and limited efficacy. This review delineates the isoform-specific roles of PDGF ligands and receptors in liver fibrosis pathogenesis. We examine this signaling axis across varying disease contexts, ranging from metabolic dysfunction-associated steatotic liver disease (MASLD) and alcoholic liver disease (ALD) to end-stage liver disease (ESLD). Furthermore, we discuss the cellular crosstalk among HSCs, Kupffer cells, and endothelial cells within the fibrotic microenvironment. Understanding the signaling mechanisms of PDGF/PDGFR may reveal novel therapeutic targets in chronic liver disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/[object Object]/",
+      "keywords": [
+        "Hepatic stellate cells",
+        "Hepatocytes",
+        "Liver disease",
+        "Platelet-derived growth factor"
+      ]
+    }
+  ]
+}
